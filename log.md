@@ -14,3 +14,6 @@
 | 2026-11-23 | wtorek 24.11 | Edukacja | kłódka i https: ostrzeżenie przeglądarki | Połączenie nie jest prywatne? Tracisz klienta |
 | 2026-11-23 | czwartek 26.11 | Demonstracje | czyja jest domena firmy (nie wyszła 21.11) | Domena nie na Ciebie? Możesz stracić adres |
 | 2026-11-23 | sobota 28.11 | Oferta | 4 pytania do wykonawcy przed zamówieniem strony | Zanim zapłacisz za stronę, zadaj 4 pytania |
+| 2026-11-30 | wtorek 1.12 | Edukacja | kłódka i https (nie wyszła 24.11, błąd Netlify 403) | Połączenie nie jest prywatne? Tracisz klienta |
+| 2026-11-30 | czwartek 3.12 | Demonstracje | czyja jest domena firmy (nie wyszła 21.11 i 26.11) | Domena nie na Ciebie? Możesz stracić adres |
+| 2026-11-30 | sobota 5.12 | Oferta | 4 pytania do wykonawcy (nie wyszła 28.11) | Zanim zapłacisz za stronę, zadaj 4 pytania |
