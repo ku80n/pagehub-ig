@@ -147,5 +147,10 @@
   "2026-11-30/k1": {
     "status": "missed",
     "noted_at": "2026-12-02T06:42:58.101452+01:00"
+  },
+  "2026-11-30/k1#reel": {
+    "status": "missed",
+    "noted_at": "2026-12-02T16:16:07.307958+01:00",
+    "note": "pominięta ręcznie: karuzela k1 nie wyszła, po odnowieniu Netlify idą tylko bieżące posty"
   }
 }
