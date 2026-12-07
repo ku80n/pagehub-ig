@@ -1,0 +1,202 @@
+{
+  "made_at": "2026-12-07T06:45:00+01:00",
+  "week": [
+    "2026-11-30",
+    "2026-12-06"
+  ],
+  "insights": false,
+  "posts": [
+    {
+      "id": "18222250489348518",
+      "key": "2026-11-30/k3#reel",
+      "kind": "rolka",
+      "at": "2026-12-06T10:05+01:00",
+      "permalink": "https://www.instagram.com/reel/DgmfanLTZ26/",
+      "topic": "Zanim zamówisz stronę: 4 pytania do wykonawcy i jak odpowiadamy na nie w PageHub",
+      "pillar": "Oferta i sprzedaż",
+      "cta_keyword": "OFERTA",
+      "likes": 0,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "18385340173213786",
+      "key": "2026-11-30/k3",
+      "kind": "karuzela",
+      "at": "2026-12-05T15:16+01:00",
+      "permalink": "https://www.instagram.com/p/DgkeN63jF7T/",
+      "topic": "Zanim zamówisz stronę: 4 pytania do wykonawcy i jak odpowiadamy na nie w PageHub",
+      "pillar": "Oferta i sprzedaż",
+      "cta_keyword": "OFERTA",
+      "likes": 0,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "17921090871262680",
+      "key": "2026-11-30/k2#reel",
+      "kind": "rolka",
+      "at": "2026-12-04T14:05+01:00",
+      "permalink": "https://www.instagram.com/reel/DghxWFBMBkH/",
+      "topic": "Czyja jest Twoja domena: 4 rzeczy do sprawdzenia i jak ustawiamy domenę",
+      "pillar": "Demonstracje i proces",
+      "cta_keyword": "DOMENA",
+      "likes": 0,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "18136169495512973",
+      "key": "2026-11-30/k2",
+      "kind": "karuzela",
+      "at": "2026-12-03T14:05+01:00",
+      "permalink": "https://www.instagram.com/p/DgfMf5TI901/",
+      "topic": "Czyja jest Twoja domena: 4 rzeczy do sprawdzenia i jak ustawiamy domenę",
+      "pillar": "Demonstracje i proces",
+      "cta_keyword": "DOMENA",
+      "likes": 1,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "18134499754687563",
+      "key": "2026-11-16/k2#reel",
+      "kind": "rolka",
+      "at": "2026-11-20T14:06+01:00",
+      "permalink": "https://www.instagram.com/reel/Df9uVMhv06A/",
+      "topic": "Usługa i miasto na stronie: co pomaga Google pokazać lokalną firmę",
+      "pillar": "Lokalność",
+      "cta_keyword": "MIASTO",
+      "likes": 2,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "18028849118874398",
+      "key": "2026-11-16/k2",
+      "kind": "karuzela",
+      "at": "2026-11-19T14:04+01:00",
+      "permalink": "https://www.instagram.com/p/Df7JS9xl0pO/",
+      "topic": "Usługa i miasto na stronie: co pomaga Google pokazać lokalną firmę",
+      "pillar": "Lokalność",
+      "cta_keyword": "MIASTO",
+      "likes": 1,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "18468132139187758",
+      "key": "2026-11-16/k1#reel",
+      "kind": "rolka",
+      "at": "2026-11-18T14:06+01:00",
+      "permalink": "https://www.instagram.com/reel/Df4ksUwgG1o/",
+      "topic": "4 pytania, na które strona główna musi odpowiedzieć od razu",
+      "pillar": "Edukacja i problemy klientów",
+      "cta_keyword": "WITAMY",
+      "likes": 1,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "18101931545424606",
+      "key": "2026-11-16/k1",
+      "kind": "karuzela",
+      "at": "2026-11-17T14:05+01:00",
+      "permalink": "https://www.instagram.com/p/Df1_0Esk-p8/",
+      "topic": "4 pytania, na które strona główna musi odpowiedzieć od razu",
+      "pillar": "Edukacja i problemy klientów",
+      "cta_keyword": "WITAMY",
+      "likes": 1,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "18122405362956137",
+      "key": "2026-11-09/k3#reel",
+      "kind": "rolka",
+      "at": "2026-11-15T10:04+01:00",
+      "permalink": "https://www.instagram.com/reel/Dfwaqc9s-7-/",
+      "topic": "Landing page czy strona firmowa: co wybrać dla małej firmy",
+      "pillar": "Oferta i sprzedaż",
+      "cta_keyword": "PAKIET",
+      "likes": 4,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "17967916416208266",
+      "key": "2026-11-09/k3",
+      "kind": "karuzela",
+      "at": "2026-11-14T10:03+01:00",
+      "permalink": "https://www.instagram.com/p/Dft1xNLjdC3/",
+      "topic": "Landing page czy strona firmowa: co wybrać dla małej firmy",
+      "pillar": "Oferta i sprzedaż",
+      "cta_keyword": "PAKIET",
+      "likes": 0,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "17995027458026964",
+      "key": "2026-11-09/k2#reel",
+      "kind": "rolka",
+      "at": "2026-11-13T14:04+01:00",
+      "permalink": "https://www.instagram.com/reel/DfrsfdeOB_V/",
+      "topic": "Jak sam zmieniasz cennik i zdjęcia w panelu strony",
+      "pillar": "Demonstracje i proces",
+      "cta_keyword": "PANEL",
+      "likes": 0,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "17900706480396805",
+      "key": "2026-11-09/k2",
+      "kind": "karuzela",
+      "at": "2026-11-12T14:04+01:00",
+      "permalink": "https://www.instagram.com/p/DfpHwXYjeVP/",
+      "topic": "Jak sam zmieniasz cennik i zdjęcia w panelu strony",
+      "pillar": "Demonstracje i proces",
+      "cta_keyword": "PANEL",
+      "likes": 1,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "18160754311506749",
+      "key": "2026-11-09/k1#reel",
+      "kind": "rolka",
+      "at": "2026-11-11T14:06+01:00",
+      "permalink": "https://www.instagram.com/reel/DfmjLTuyPP0/",
+      "topic": "Kolory strony dobrane do branży: 6 gotowych palet z kodami",
+      "pillar": "Edukacja i problemy klientów",
+      "cta_keyword": "KOLORY",
+      "likes": 6,
+      "comments": 0,
+      "leads": 0
+    },
+    {
+      "id": "17924817687219812",
+      "key": "2026-11-09/k1",
+      "kind": "karuzela",
+      "at": "2026-11-10T14:06+01:00",
+      "permalink": "https://www.instagram.com/p/Dfj-WAqDHGV/",
+      "topic": "Kolory strony dobrane do branży: 6 gotowych palet z kodami",
+      "pillar": "Edukacja i problemy klientów",
+      "cta_keyword": "KOLORY",
+      "likes": 4,
+      "comments": 0,
+      "leads": 0
+    }
+  ],
+  "account": {
+    "followers_count": 15,
+    "follows_count": 1,
+    "media_count": 42
+  },
+  "insights_error": "GET https://graph.facebook.com/v26.0/18222250489348518/insights -> HTTP 400: (#10) Application does not have permission for this action",
+  "leads": {
+    "komentarze": 0,
+    "wiadomości": 0
+  }
+}
