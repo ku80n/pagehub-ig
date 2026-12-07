@@ -1,0 +1,92 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "czwartek 10.12, 14:00",
+    "publish_at": "2026-12-10T14:00:00+01:00",
+    "pillar": "Demonstracje i proces",
+    "topic": "Formularz kontaktowy: 4 rzeczy, przez które klient rezygnuje z wysłania zapytania",
+    "goal": "zapisy (lista do sprawdzenia przy własnym formularzu)",
+    "cta_keyword": "FORMULARZ",
+    "reply_hint": "Cześć, dzięki za komentarz! Masz już stronę z formularzem, czy planujesz nową? Formularz kontaktowy jest w naszym pakiecie Strona Firmowa, który zaczyna się od 1500 zł. Dokładną cenę ustalamy po rozmowie. Napisz, czym zajmuje się Twoja firma i o co zwykle pytają Cię klienci.",
+    "caption_ig": "Klient wpisał pytanie, kliknął Wyślij i nie wie, czy coś się stało. Wyśle drugi raz? Raczej zadzwoni gdzie indziej.\n\nDobry formularz kontaktowy to 4 rzeczy: tylko potrzebne pola, opis nad każdym polem, klawiatura dopasowana do pola na telefonie i jasny komunikat po wysłaniu. Każda z nich usuwa jeden powód, żeby zrezygnować w połowie.\n\nFormularz jest w naszym pakiecie Strona Firmowa, od 1500 zł.\n\nPlanujesz nową stronę? Napisz FORMULARZ w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #stronainternetowa #stronadlafirmy #małybiznes",
+    "caption_reel": "Twój klient kliknął \"Wyślij\" i nie wie, czy coś się stało? To zapytanie właśnie przepadło.\n\n4 problemy, 4 rozwiązania. Komunikat \"Wiadomość wysłana\". Trzy pola: imię, kontakt, wiadomość. Opis nad każdym polem, a przy numerze telefonu klawiatura z cyframi na Androidzie i iPhonie. U nas taki formularz jest w pakiecie Strona Firmowa, od 1500 zł, więc nie musisz o niego dopłacać.\n\nNapisz FORMULARZ w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #stronadlafirmy #małybiznes",
+    "reel_pendulum": {
+      "questions": [
+        "WIADOMOŚĆ DOSZŁA CZY NIE?",
+        "ZA DUŻO PÓL W FORMULARZU?",
+        "NIE WIESZ, CO WPISAĆ?",
+        "ZŁA KLAWIATURA NA TELEFONIE?"
+      ],
+      "answers": [
+        "JASNE POTWIERDZENIE.",
+        "TYLKO TO, CO POTRZEBNE.",
+        "OPIS NAD KAŻDYM POLEM.",
+        "CYFRY DO NUMERU."
+      ],
+      "closing": "TAK DZIAŁA DOBRY FORMULARZ.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Klient znalazł Twoją stronę, wpisał pytanie i kliknął Wyślij. Ekran się nie zmienił. Doszło czy nie?\n\nNie wiadomo.\n\nKlient raczej nie będzie tego sprawdzał, tylko zamknie kartę i zadzwoni do kogoś, kto odbiera telefon, a Ty nawet się nie dowiesz, że ktoś pytał o Twoją usługę.\n\nCo warto sprawdzić we własnym formularzu, najlepiej na telefonie:\n- czy pyta tylko o to, co naprawdę potrzebne,\n- czy opis każdego pola jest nad nim, a nie znika po kliknięciu,\n- czy przy numerze telefonu pojawia się klawiatura z cyframi,\n- czy po wysłaniu widać jasny komunikat, że wiadomość doszła.\n\nNajprostszy test? Wyślij sobie wiadomość ze swojej strony i zobacz, czy w ogóle przyszła.\n\nW PageHub formularz kontaktowy jest w pakiecie Strona Firmowa, od 1500 zł. Planujesz nową stronę? Napisz do nas: https://pagehub.pl/#contact",
+    "alt": "Okładka karuzeli PageHub: napis Twój formularz odstrasza klientów? Sprawdź 4 rzeczy oraz zapowiedź listy do sprawdzenia formularza kontaktowego."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "formularz",
+      "title": "Twój formularz *odstrasza* klientów? Sprawdź 4 rzeczy",
+      "subtitle": "Lista do sprawdzenia na telefonie, zanim zgubisz kolejne zapytanie."
+    },
+    {
+      "type": "text",
+      "title": "Kliknął Wyślij. *I co dalej?*",
+      "body": "Ekran się nie zmienia, nie wiadomo, czy wiadomość doszła. Klient nie będzie zgadywał. Zamknie kartę i zadzwoni do kogoś innego."
+    },
+    {
+      "type": "text",
+      "kicker": "1/4",
+      "title": "Tylko potrzebne *pola*",
+      "body": "Imię, kontakt i wiadomość zwykle wystarczą. Każde kolejne pole to jeszcze jedno pytanie, na które klient musi odpowiedzieć, zanim cokolwiek wyśle."
+    },
+    {
+      "type": "text",
+      "kicker": "2/4",
+      "title": "Opis nad polem, nie *w środku*",
+      "body": "Podpowiedź w środku pola znika, gdy klient zaczyna pisać. Po chwili nie pamięta, o co pytało pole. Opis nad polem zostaje na miejscu."
+    },
+    {
+      "type": "text",
+      "kicker": "3/4",
+      "title": "Właściwa klawiatura na *telefonie*",
+      "body": "Pole na numer powinno otwierać klawiaturę z cyframi, a pole na e-mail tę z małpą. Mniej przełączania, mniej literówek w danych do kontaktu."
+    },
+    {
+      "type": "text",
+      "kicker": "4/4",
+      "title": "Jasny komunikat po *wysłaniu*",
+      "body": "Klient musi zobaczyć, że wiadomość doszła. Bez tego wysyła ją drugi raz albo uznaje, że formularz po prostu *nie działa*."
+    },
+    {
+      "type": "text",
+      "kicker": "w PageHub",
+      "title": "Formularz jest w *pakiecie*",
+      "body": "Formularz kontaktowy wchodzi w pakiet Strona Firmowa, od 1500 zł. Strona działa na telefonie, tablecie i komputerze, więc formularz też."
+    },
+    {
+      "type": "list",
+      "title": "Dobry formularz: *lista*",
+      "items": [
+        "Tylko potrzebne pola",
+        "Opis nad każdym polem",
+        "Klawiatura dopasowana do pola",
+        "Potwierdzenie po wysłaniu"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Twój formularz *milczy*?",
+      "body": "Zapisz listę i wyślij sobie testową wiadomość. Planujesz nową stronę? Napisz *FORMULARZ* w komentarzu.",
+      "button": "Napisz FORMULARZ"
+    }
+  ]
+}

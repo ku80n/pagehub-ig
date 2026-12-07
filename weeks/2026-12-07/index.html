@@ -1,0 +1,199 @@
+
+<title>PageHub Instagram</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* layout: one column of posts in publishing order; each post = slide strip + two caption panes */
+:root {
+  --bg: #0B0F14; --panel: #121821; --line: #243040; --fg: #E6EDF3;
+  --muted: #8B98A8; --accent: #1C98C3; --accent-ink: #0B0F14; --ok: #3FB68B;
+  --display: "IBM Plex Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+  --bg: #F3F6F8; --panel: #FFFFFF; --line: #D5DEE6; --fg: #0F1720;
+  --muted: #5A6878; --accent: #13789C; --accent-ink: #FFFFFF; --ok: #1F8A63; color-scheme: light } }
+:root[data-theme="light"] {
+  --bg: #F3F6F8; --panel: #FFFFFF; --line: #D5DEE6; --fg: #0F1720;
+  --muted: #5A6878; --accent: #13789C; --accent-ink: #FFFFFF; --ok: #1F8A63; color-scheme: light }
+body { background: var(--bg); color: var(--fg); font: 16px/1.55 var(--body); }
+.wrap { max-width: 1000px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 56px; }
+header { display: flex; flex-direction: column; gap: 10px; }
+.eyebrow { font: 500 13px var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h1 { font: 700 clamp(28px, 5vw, 40px)/1.15 var(--display); letter-spacing: -.02em; text-wrap: balance; margin: 0; }
+.how { color: var(--muted); max-width: 62ch; margin: 0; }
+.how b { color: var(--fg); font-weight: 600; }
+article { display: flex; flex-direction: column; gap: 18px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { font: 500 13px var(--display); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+.chip.when { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+h2 { font: 700 clamp(20px, 3.4vw, 26px)/1.25 var(--display); margin: 0; text-wrap: balance; }
+.strip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+.strip img { flex: none; width: min(300px, 72vw); aspect-ratio: 4 / 5; height: auto; max-width: 100%;
+  border-radius: 10px; border: 1px solid var(--line); scroll-snap-align: start; background: #0B0F14; }
+.hint { font-size: 13px; color: var(--muted); margin: -6px 0 0; }
+.panes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 14px; }
+.pane { background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.pane-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.pane-title { font: 500 13px var(--display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.copy { font: 600 14px var(--body); color: var(--accent-ink); background: var(--accent); border: 0;
+  border-radius: 8px; padding: 7px 14px; cursor: pointer; }
+.copy:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.copy.done { background: var(--ok); }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font: 15px/1.55 var(--body); }
+.alt { font-size: 14px; color: var(--muted); }
+.alt b { color: var(--fg); font-weight: 600; }
+.nw { white-space: nowrap; }
+footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (prefers-reduced-motion: reduce) { .strip { scroll-behavior: auto; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">PageHub · Instagram</span>
+    <h1>Karuzele na <span class="nw">7-13</span> grudnia 2026</h1>
+    <p class="how">Przejrzyj, popraw co chcesz i zaplanuj w <b>Meta Business Suite</b>: wgraj slajdy w kolejności, wklej podpis, ustaw godzinę z etykiety. Wszystkie pliki są też w paczce ZIP w czacie.</p>
+  </header>
+  <article>
+  <div class="meta"><span class="chip when">wtorek 8.12, 14:00</span>
+  <span class="chip">Edukacja i problemy klientów</span><span class="chip">9 slajdów</span></div>
+  <h2>Kłódka i https: 4 rzeczy, przez które przeglądarka ostrzega przed stroną firmy</h2>
+  <div class="strip"><img src="k1/01.png" alt="Okładka karuzeli PageHub: napis Połączenie nie jest prywatne? Tracisz klienta oraz zapowiedź 4 rzeczy do sprawdzenia przy adresie strony." loading="lazy" width="1080" height="1350"><img src="k1/02.png" alt="Slajd 2 z 9" loading="lazy" width="1080" height="1350"><img src="k1/03.png" alt="Slajd 3 z 9" loading="lazy" width="1080" height="1350"><img src="k1/04.png" alt="Slajd 4 z 9" loading="lazy" width="1080" height="1350"><img src="k1/05.png" alt="Slajd 5 z 9" loading="lazy" width="1080" height="1350"><img src="k1/06.png" alt="Slajd 6 z 9" loading="lazy" width="1080" height="1350"><img src="k1/07.png" alt="Slajd 7 z 9" loading="lazy" width="1080" height="1350"><img src="k1/08.png" alt="Slajd 8 z 9" loading="lazy" width="1080" height="1350"><img src="k1/09.png" alt="Slajd 9 z 9" loading="lazy" width="1080" height="1350"></div>
+  <p class="hint">Przewiń w bok. Przytrzymaj grafikę (telefon) albo kliknij prawym (komputer), żeby zapisać.</p>
+  <div class="panes">
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Instagram</span>
+  <button class="copy" type="button" data-target="ig1">Kopiuj</button></div>
+  <p class="text" id="ig1">Czerwony ekran &quot;Połączenie nie jest prywatne&quot; zamiast Twojej strony? Klient nie będzie szukał przyczyny.
+
+Sprawdź 4 rzeczy: czy adres ma https, czy certyfikat jest ważny, czy wersja z http przenosi na https i czy każde zdjęcie ładuje się bezpiecznie. Chrome oznacza strony bez https jako niezabezpieczone. A przy wygasłym certyfikacie klient utknie na ostrzeżeniu, zanim zobaczy choć jedno zdanie z Twojej oferty.
+
+Nasze strony stoją na Netlify. Tam certyfikat odnawia się sam.
+
+Planujesz nową stronę? Napisz HTTPS w komentarzu albo wypełnij formularz na pagehub.pl.
+
+#stronywww #stronainternetowa #stronadlafirmy #małybiznes</p>
+</div>
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Facebook</span>
+  <button class="copy" type="button" data-target="fb1">Kopiuj</button></div>
+  <p class="text" id="fb1">Wchodzisz na stronę firmy, a zamiast niej czerwony ekran i napis &quot;Połączenie nie jest prywatne&quot;. Klikasz dalej czy zamykasz kartę?
+
+Twoi klienci mają ten sam wybór na Twojej stronie, a Ty możesz o tym w ogóle nie wiedzieć, bo mało kto codziennie otwiera własną stronę i patrzy na pasek adresu. Klient patrzy.
+
+4 rzeczy do sprawdzenia w Chrome albo na telefonie:
+- czy adres zaczyna się od https i jest przy nim kłódka,
+- czy certyfikat jest ważny (ma datę, po której wygasa),
+- czy wpisanie adresu z http przenosi na https,
+- czy zdjęcia i skrypty też ładują się przez https.
+
+Kilka minut.
+
+W PageHub strony stawiamy na Netlify, gdzie certyfikat wystawia się i odnawia automatycznie, a wersja z http sama przenosi na https. Planujesz nową stronę? Napisz do nas: https://pagehub.pl/#contact</p>
+</div>
+  </div>
+  <p class="alt"><b>Tekst alternatywny okładki:</b> Okładka karuzeli PageHub: napis Połączenie nie jest prywatne? Tracisz klienta oraz zapowiedź 4 rzeczy do sprawdzenia przy adresie strony.</p>
+</article><article>
+  <div class="meta"><span class="chip when">czwartek 10.12, 14:00</span>
+  <span class="chip">Demonstracje i proces</span><span class="chip">9 slajdów</span></div>
+  <h2>Formularz kontaktowy: 4 rzeczy, przez które klient rezygnuje z wysłania zapytania</h2>
+  <div class="strip"><img src="k2/01.png" alt="Okładka karuzeli PageHub: napis Twój formularz odstrasza klientów? Sprawdź 4 rzeczy oraz zapowiedź listy do sprawdzenia formularza kontaktowego." loading="lazy" width="1080" height="1350"><img src="k2/02.png" alt="Slajd 2 z 9" loading="lazy" width="1080" height="1350"><img src="k2/03.png" alt="Slajd 3 z 9" loading="lazy" width="1080" height="1350"><img src="k2/04.png" alt="Slajd 4 z 9" loading="lazy" width="1080" height="1350"><img src="k2/05.png" alt="Slajd 5 z 9" loading="lazy" width="1080" height="1350"><img src="k2/06.png" alt="Slajd 6 z 9" loading="lazy" width="1080" height="1350"><img src="k2/07.png" alt="Slajd 7 z 9" loading="lazy" width="1080" height="1350"><img src="k2/08.png" alt="Slajd 8 z 9" loading="lazy" width="1080" height="1350"><img src="k2/09.png" alt="Slajd 9 z 9" loading="lazy" width="1080" height="1350"></div>
+  <p class="hint">Przewiń w bok. Przytrzymaj grafikę (telefon) albo kliknij prawym (komputer), żeby zapisać.</p>
+  <div class="panes">
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Instagram</span>
+  <button class="copy" type="button" data-target="ig2">Kopiuj</button></div>
+  <p class="text" id="ig2">Klient wpisał pytanie, kliknął Wyślij i nie wie, czy coś się stało. Wyśle drugi raz? Raczej zadzwoni gdzie indziej.
+
+Dobry formularz kontaktowy to 4 rzeczy: tylko potrzebne pola, opis nad każdym polem, klawiatura dopasowana do pola na telefonie i jasny komunikat po wysłaniu. Każda z nich usuwa jeden powód, żeby zrezygnować w połowie.
+
+Formularz jest w naszym pakiecie Strona Firmowa, od 1500 zł.
+
+Planujesz nową stronę? Napisz FORMULARZ w komentarzu albo wypełnij formularz na pagehub.pl.
+
+#stronywww #stronainternetowa #stronadlafirmy #małybiznes</p>
+</div>
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Facebook</span>
+  <button class="copy" type="button" data-target="fb2">Kopiuj</button></div>
+  <p class="text" id="fb2">Klient znalazł Twoją stronę, wpisał pytanie i kliknął Wyślij. Ekran się nie zmienił. Doszło czy nie?
+
+Nie wiadomo.
+
+Klient raczej nie będzie tego sprawdzał, tylko zamknie kartę i zadzwoni do kogoś, kto odbiera telefon, a Ty nawet się nie dowiesz, że ktoś pytał o Twoją usługę.
+
+Co warto sprawdzić we własnym formularzu, najlepiej na telefonie:
+- czy pyta tylko o to, co naprawdę potrzebne,
+- czy opis każdego pola jest nad nim, a nie znika po kliknięciu,
+- czy przy numerze telefonu pojawia się klawiatura z cyframi,
+- czy po wysłaniu widać jasny komunikat, że wiadomość doszła.
+
+Najprostszy test? Wyślij sobie wiadomość ze swojej strony i zobacz, czy w ogóle przyszła.
+
+W PageHub formularz kontaktowy jest w pakiecie Strona Firmowa, od 1500 zł. Planujesz nową stronę? Napisz do nas: https://pagehub.pl/#contact</p>
+</div>
+  </div>
+  <p class="alt"><b>Tekst alternatywny okładki:</b> Okładka karuzeli PageHub: napis Twój formularz odstrasza klientów? Sprawdź 4 rzeczy oraz zapowiedź listy do sprawdzenia formularza kontaktowego.</p>
+</article><article>
+  <div class="meta"><span class="chip when">sobota 12.12, 10:00</span>
+  <span class="chip">Edukacja i problemy klientów</span><span class="chip">9 slajdów</span></div>
+  <h2>Czytelność strony: 4 powody, przez które klient nie przeczyta tekstu (kontrast, napis na zdjęciu, ściana tekstu, niewidoczny przycisk)</h2>
+  <div class="strip"><img src="k3/01.png" alt="Okładka karuzeli PageHub: napis Klient nie przeczyta Twojej strony? 4 powody oraz zapowiedź listy rzeczy, które psują czytelność tekstu." loading="lazy" width="1080" height="1350"><img src="k3/02.png" alt="Slajd 2 z 9" loading="lazy" width="1080" height="1350"><img src="k3/03.png" alt="Slajd 3 z 9" loading="lazy" width="1080" height="1350"><img src="k3/04.png" alt="Slajd 4 z 9" loading="lazy" width="1080" height="1350"><img src="k3/05.png" alt="Slajd 5 z 9" loading="lazy" width="1080" height="1350"><img src="k3/06.png" alt="Slajd 6 z 9" loading="lazy" width="1080" height="1350"><img src="k3/07.png" alt="Slajd 7 z 9" loading="lazy" width="1080" height="1350"><img src="k3/08.png" alt="Slajd 8 z 9" loading="lazy" width="1080" height="1350"><img src="k3/09.png" alt="Slajd 9 z 9" loading="lazy" width="1080" height="1350"></div>
+  <p class="hint">Przewiń w bok. Przytrzymaj grafikę (telefon) albo kliknij prawym (komputer), żeby zapisać.</p>
+  <div class="panes">
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Instagram</span>
+  <button class="copy" type="button" data-target="ig3">Kopiuj</button></div>
+  <p class="text" id="ig3">Jasnoszary tekst na białym tle? Wytyczne WCAG zalecają dla zwykłego tekstu kontrast co najmniej 4,5 do 1.
+
+Na monitorze szarość wygląda elegancko. Na telefonie w słońcu znika. Czytelność psują najczęściej 4 rzeczy: za słaby kontrast, napis na jasnym zdjęciu, długi akapit bez nagłówków i przycisk, który zlewa się z tłem.
+
+Nie musisz niczego mierzyć. Otwórz swoją stronę na telefonie przy oknie i spróbuj przeczytać cennik.
+
+Planujesz nową stronę? Napisz KONTRAST w komentarzu albo wypełnij formularz na pagehub.pl.
+
+#stronywww #webdesign #stronadlafirmy #małybiznes</p>
+</div>
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Facebook</span>
+  <button class="copy" type="button" data-target="fb3">Kopiuj</button></div>
+  <p class="text" id="fb3">Ładny projekt, modny jasnoszary tekst, zdjęcie na całą szerokość. A klient stoi na przystanku z telefonem i nie może przeczytać, ile kosztuje Twoja usługa.
+
+Czytelność to nie kwestia gustu. Najczęściej psują ją 4 rzeczy:
+- za słaby kontrast tekstu z tłem (wytyczne WCAG zalecają dla zwykłego tekstu co najmniej 4,5 do 1),
+- biały napis na jasnym zdjęciu,
+- długi akapit bez nagłówków i odstępów,
+- przycisk Zadzwoń w kolorze, który zlewa się z resztą.
+
+Najprostszy test: otwórz swoją stronę na telefonie przy oknie albo na dworze. Da się przeczytać cennik bez mrużenia oczu?
+
+W PageHub każdą stronę projektujemy od zera, razem z kolorami i układem tekstu. Planujesz nową stronę? Napisz do nas: https://pagehub.pl/#contact</p>
+</div>
+  </div>
+  <p class="alt"><b>Tekst alternatywny okładki:</b> Okładka karuzeli PageHub: napis Klient nie przeczyta Twojej strony? 4 powody oraz zapowiedź listy rzeczy, które psują czytelność tekstu.</p>
+</article>
+  <footer>Wygenerowano automatycznie. Nic nie zostało opublikowane. Źródła i plan tygodnia: plan.md w repo.</footer>
+</div>
+
+<script>
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.copy');
+  if (!btn) return;
+  const src = document.getElementById(btn.dataset.target);
+  const text = src.innerText;
+  const done = () => { btn.textContent = 'Skopiowano'; btn.classList.add('done');
+    setTimeout(() => { btn.textContent = 'Kopiuj'; btn.classList.remove('done'); }, 1800); };
+  try { await navigator.clipboard.writeText(text); done(); }
+  catch (_) {
+    const r = document.createRange(); r.selectNodeContents(src);
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    btn.textContent = 'Zaznaczono, skopiuj ręcznie';
+  }
+});
+</script>

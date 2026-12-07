@@ -1,0 +1,109 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "sobota 12.12, 10:00",
+    "publish_at": "2026-12-12T10:00:00+01:00",
+    "pillar": "Edukacja i problemy klientów",
+    "topic": "Czytelność strony: 4 powody, przez które klient nie przeczyta tekstu (kontrast, napis na zdjęciu, ściana tekstu, niewidoczny przycisk)",
+    "goal": "udostępnienia i zapisy (lista do sprawdzenia własnej strony)",
+    "cta_keyword": "KONTRAST",
+    "reply_hint": "Cześć, dzięki za komentarz! Masz już stronę, czy planujesz nową? Każdą stronę projektujemy od zera, razem z kolorami i układem tekstu pod Twoją branżę. Landing page jest od 800 zł, strona firmowa od 1500 zł, dokładną cenę ustalamy po rozmowie. Napisz, czym zajmuje się Twoja firma.",
+    "caption_ig": "Jasnoszary tekst na białym tle? Wytyczne WCAG zalecają dla zwykłego tekstu kontrast co najmniej 4,5 do 1.\n\nNa monitorze szarość wygląda elegancko. Na telefonie w słońcu znika. Czytelność psują najczęściej 4 rzeczy: za słaby kontrast, napis na jasnym zdjęciu, długi akapit bez nagłówków i przycisk, który zlewa się z tłem.\n\nNie musisz niczego mierzyć. Otwórz swoją stronę na telefonie przy oknie i spróbuj przeczytać cennik.\n\nPlanujesz nową stronę? Napisz KONTRAST w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #webdesign #stronadlafirmy #małybiznes",
+    "caption_reel": "Szary tekst na białym tle? Twój klient na telefonie w słońcu go nie widzi.\n\n4 problemy, 4 rozwiązania. Zamiast bladej szarości dajemy grafit na bieli, bo wytyczne WCAG zalecają dla zwykłego tekstu kontrast co najmniej 4,5 do 1, a pod napis na zdjęciu kładziemy ciemną nakładkę. Ściana tekstu? Krótkie akapity. Przycisk \"Zadzwoń\" dostaje najmocniejszy kolor na Twojej stronie. Proste.\n\nNapisz KONTRAST w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #webdesign #stronadlafirmy",
+    "reel_pendulum": {
+      "questions": [
+        "SZARY TEKST NA BIAŁYM?",
+        "NAPIS GINIE NA ZDJĘCIU?",
+        "ŚCIANA TEKSTU?",
+        "NIE WIDAĆ PRZYCISKU?"
+      ],
+      "answers": [
+        "CIEMNY TEKST, JASNE TŁO.",
+        "CIEMNA NAKŁADKA POD NAPISEM.",
+        "KRÓTKIE AKAPITY I NAGŁÓWKI.",
+        "PRZYCISK W MOCNYM KOLORZE."
+      ],
+      "closing": "TAKĄ STRONĘ SIĘ CZYTA.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Ładny projekt, modny jasnoszary tekst, zdjęcie na całą szerokość. A klient stoi na przystanku z telefonem i nie może przeczytać, ile kosztuje Twoja usługa.\n\nCzytelność to nie kwestia gustu. Najczęściej psują ją 4 rzeczy:\n- za słaby kontrast tekstu z tłem (wytyczne WCAG zalecają dla zwykłego tekstu co najmniej 4,5 do 1),\n- biały napis na jasnym zdjęciu,\n- długi akapit bez nagłówków i odstępów,\n- przycisk Zadzwoń w kolorze, który zlewa się z resztą.\n\nNajprostszy test: otwórz swoją stronę na telefonie przy oknie albo na dworze. Da się przeczytać cennik bez mrużenia oczu?\n\nW PageHub każdą stronę projektujemy od zera, razem z kolorami i układem tekstu. Planujesz nową stronę? Napisz do nas: https://pagehub.pl/#contact",
+    "alt": "Okładka karuzeli PageHub: napis Klient nie przeczyta Twojej strony? 4 powody oraz zapowiedź listy rzeczy, które psują czytelność tekstu."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "czytelność",
+      "title": "Klient nie przeczyta Twojej *strony*? 4 powody",
+      "subtitle": "Tekst, który ginie na telefonie, i proste poprawki."
+    },
+    {
+      "type": "text",
+      "title": "Ładnie, ale *nieczytelnie*",
+      "body": "Klient czyta Twoją stronę na telefonie, często w słońcu. Jeśli tekst zlewa się z tłem, nie będzie mrużył oczu. Wróci do wyników *wyszukiwania*."
+    },
+    {
+      "type": "text",
+      "kicker": "1/4",
+      "title": "Za słaby *kontrast*",
+      "body": "Jasnoszary tekst na bieli wygląda elegancko na monitorze, a na telefonie znika. Wytyczne WCAG zalecają dla zwykłego tekstu kontrast co najmniej 4,5 do 1."
+    },
+    {
+      "type": "text",
+      "kicker": "2/4",
+      "title": "Napis na *zdjęciu*",
+      "body": "Biały napis na jasnym zdjęciu raz widać, raz nie. Pomaga ciemna, półprzezroczysta nakładka pod tekstem albo tekst obok zdjęcia."
+    },
+    {
+      "type": "text",
+      "kicker": "3/4",
+      "title": "Ściana *tekstu*",
+      "body": "Długi akapit bez nagłówków wygląda jak regulamin. Krótkie akapity i nagłówki pomagają klientowi szybko znaleźć to, czego szuka."
+    },
+    {
+      "type": "text",
+      "kicker": "4/4",
+      "title": "Przycisk, którego *nie widać*",
+      "body": "Blady przycisk w kolorze tła łatwo przeoczyć. Najważniejsze działanie, takie jak Zadzwoń albo Umów wizytę, dostaje najmocniejszy kolor na stronie."
+    },
+    {
+      "type": "palette",
+      "kicker": "przykład",
+      "title": "Grafit i *błękit*",
+      "palette": {
+        "bg": "#FFFFFF",
+        "text": "#1F2933",
+        "main": "#3E4C59",
+        "accent": "#0B6FA4",
+        "names": {
+          "bg": "biel",
+          "text": "grafit",
+          "main": "łupek",
+          "accent": "błękit"
+        }
+      },
+      "mock": {
+        "headline": "Gabinet fizjoterapii",
+        "line": "Rehabilitacja i masaż",
+        "button": "Umów wizytę"
+      },
+      "note": "Przykładowe kolory. Grafit na bieli czyta się bez wysiłku, a błękitny przycisk *widać od razu*."
+    },
+    {
+      "type": "list",
+      "title": "Czytelna strona: *lista*",
+      "items": [
+        "Ciemny tekst na jasnym tle",
+        "Nakładka pod napisem na zdjęciu",
+        "Krótkie akapity i nagłówki",
+        "Przycisk w najmocniejszym kolorze"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Twoja strona *się zlewa*?",
+      "body": "Zapisz listę na później. Planujesz nową stronę? Napisz *KONTRAST* w komentarzu albo wypełnij formularz na pagehub.pl.",
+      "button": "Napisz KONTRAST"
+    }
+  ]
+}

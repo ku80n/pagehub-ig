@@ -17,3 +17,6 @@
 | 2026-11-30 | wtorek 1.12 | Edukacja | kłódka i https (nie wyszła 24.11, błąd Netlify 403) | Połączenie nie jest prywatne? Tracisz klienta |
 | 2026-11-30 | czwartek 3.12 | Demonstracje | czyja jest domena firmy (nie wyszła 21.11 i 26.11) | Domena nie na Ciebie? Możesz stracić adres |
 | 2026-11-30 | sobota 5.12 | Oferta | 4 pytania do wykonawcy (nie wyszła 28.11) | Zanim zapłacisz za stronę, zadaj 4 pytania |
+| 2026-12-07 | wtorek 8.12 | Edukacja | kłódka i https (nie wyszła 24.11 ani 1.12) | Połączenie nie jest prywatne? Tracisz klienta |
+| 2026-12-07 | czwartek 10.12 | Demonstracje | formularz kontaktowy: 4 rzeczy do sprawdzenia | Twój formularz odstrasza klientów? Sprawdź 4 rzeczy |
+| 2026-12-07 | sobota 12.12 | Edukacja | czytelność: kontrast, napis na zdjęciu, ściana tekstu, przycisk | Klient nie przeczyta Twojej strony? 4 powody |
