@@ -1,0 +1,90 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "czwartek 17.12, 14:00",
+    "publish_at": "2026-12-17T14:00:00+01:00",
+    "pillar": "Demonstracje i proces",
+    "topic": "Co widzi Google na stronie: test źródła strony i Angular SSR",
+    "goal": "zapisy (test do zrobienia na własnej stronie)",
+    "cta_keyword": "ROBOT",
+    "reply_hint": "Cześć, dzięki za komentarz! Zrobiłeś już test na swojej stronie, czy planujesz nową? Nasze strony działają na Angular SSR, więc tekst jest w kodzie od razu, a po starcie dodajemy stronę do Google Search Console. Landing Page zaczyna się od 800 zł, Strona Firmowa od 1500 zł, dokładną cenę ustalamy po rozmowie. Napisz, czym zajmuje się Twoja firma.",
+    "caption_ig": "Klient widzi gotową stronę. Robot Google najpierw czyta kod, który wysyła serwer. I tam Twojej oferty może jeszcze nie być.\n\nTest na komputerze: wejdź na swoją stronę, naciśnij Ctrl+U, potem Ctrl+F i wpisz nazwę swojej usługi. Jest w kodzie? Dobrze. Pusto? Treść dokleja dopiero skrypt w przeglądarce, a Google musi poczekać, aż stronę przetworzy.\n\nNasze strony działają na Angular SSR. Serwer wysyła gotowy tekst, więc robot dostaje go od razu.\n\nPlanujesz nową stronę? Napisz ROBOT w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #stronainternetowa #stronadlafirmy #angular",
+    "caption_reel": "Twoja oferta jest na stronie, a Google jej nie widzi? Zwykle chodzi o to, kiedy tekst trafia do kodu.\n\nSprawdzisz to sam. W źródle strony, pod Ctrl+U, od razu widać, czy tekst tam jest. W PageHub piszemy strony na Angular SSR, więc serwer wysyła gotowy tekst, a po starcie zgłaszamy stronę do Google Search Console.\n\nNapisz ROBOT w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #stronadlafirmy #angular",
+    "reel_pendulum": {
+      "questions": [
+        "GOOGLE NIE WIDZI OFERTY?",
+        "NIE WIESZ, CO WIDZI GOOGLE?",
+        "GOOGLE CZEKA NA TREŚĆ?",
+        "NOWA STRONA, GOOGLE MILCZY?"
+      ],
+      "answers": [
+        "TEKST W KODZIE OD RAZU.",
+        "SPRAWDŹ ŹRÓDŁO STRONY.",
+        "SERWER WYSYŁA GOTOWY TEKST.",
+        "ZGŁASZAMY JĄ DO GOOGLE."
+      ],
+      "closing": "TAK GOOGLE CZYTA TWOJĄ STRONĘ.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Ty i Twój klient widzicie na stronie gotową ofertę. Robot Google zaczyna inaczej. Najpierw czyta kod, który wysyła serwer, i jeśli w tym kodzie nie ma tekstu, musi poczekać, aż strona złoży się ze skryptu.\n\nMożesz to sprawdzić na komputerze.\n\n1. Wejdź na swoją stronę i naciśnij Ctrl+U (na Macu Cmd+Option+U). Otworzy się źródło strony.\n2. Naciśnij Ctrl+F i wpisz nazwę swojej usługi albo miasta z pierwszego ekranu.\n\nJest? Świetnie.\nNie ma? Wtedy strona trafia do kolejki. Według Google może tam czekać kilka sekund, a może dłużej. Inne roboty nie zawsze uruchamiają skrypty.\n\nW PageHub piszemy strony na Angular SSR, więc serwer wysyła gotowy tekst. Po starcie dodajemy stronę do Google Search Console.\n\nŹródło o kolejce: https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics\nPlanujesz nową stronę? https://pagehub.pl/#contact",
+    "alt": "Okładka karuzeli PageHub: napis Google nie widzi Twojej oferty? Sprawdź to oraz zapowiedź testu, który pokazuje, co robot Google dostaje ze strony."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "test na komputerze",
+      "title": "Google nie widzi Twojej *oferty*? Sprawdź to",
+      "subtitle": "Prosty test w przeglądarce: co robot dostaje z Twojej strony."
+    },
+    {
+      "type": "text",
+      "title": "Klient widzi, robot *czyta*",
+      "body": "Klient widzi gotową stronę. Robot Google najpierw czyta kod, który wysyła serwer. Jeśli nie ma tam Twojej oferty, Google musi na nią poczekać."
+    },
+    {
+      "type": "text",
+      "kicker": "krok 1",
+      "title": "Otwórz *źródło* strony",
+      "body": "Na komputerze wejdź na swoją stronę i naciśnij Ctrl+U. Na Macu Cmd+Option+U. Zobaczysz kod, który dostaje przeglądarka i robot."
+    },
+    {
+      "type": "text",
+      "kicker": "krok 2",
+      "title": "Poszukaj swojej *usługi*",
+      "body": "Naciśnij Ctrl+F i wpisz nazwę usługi albo miasta z pierwszego ekranu. Jest w kodzie? Dobrze. Pusto? Przejdź dalej."
+    },
+    {
+      "type": "text",
+      "title": "Pusto? Tekst dokleja *skrypt*",
+      "body": "Część stron wysyła prawie pusty kod. Treść pojawia się dopiero wtedy, gdy przeglądarka uruchomi skrypt. Google też to umie, ale nie od razu."
+    },
+    {
+      "type": "text",
+      "title": "Google czeka w *kolejce*",
+      "body": "Według Google taka strona czeka na przetworzenie kilka sekund, ale może dłużej. A nie każdy inny robot w ogóle uruchamia skrypty."
+    },
+    {
+      "type": "text",
+      "kicker": "w PageHub",
+      "title": "Tekst w kodzie *od razu*",
+      "body": "Piszemy strony na Angular SSR: serwer wysyła gotową stronę z tekstem. Po starcie dodajemy ją do Google Search Console."
+    },
+    {
+      "type": "list",
+      "title": "Test w *2 krokach*",
+      "items": [
+        "Ctrl+U: źródło strony",
+        "Ctrl+F: nazwa Twojej usługi",
+        "Jest w kodzie: robot ją przeczyta",
+        "Pusto: tekst dokleja skrypt"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "W kodzie *pusto*?",
+      "body": "Zapisz test na później. Planujesz nową stronę? Napisz *ROBOT* w komentarzu albo wypełnij formularz na pagehub.pl.",
+      "button": "Napisz ROBOT"
+    }
+  ]
+}

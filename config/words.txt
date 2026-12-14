@@ -26,3 +26,5 @@ barbera
 barberem
 barberze
 https
+Cmd
+Option

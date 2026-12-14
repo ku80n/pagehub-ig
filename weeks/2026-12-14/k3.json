@@ -1,0 +1,96 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "sobota 19.12, 10:00",
+    "publish_at": "2026-12-19T10:00:00+01:00",
+    "pillar": "Oferta i sprzedaż",
+    "topic": "Firma tylko na Facebooku czy własna strona: czego sam profil nie da firmie i od czego zacząć (Landing Page od 800 zł)",
+    "goal": "zapytania (komentarz WYCENA albo formularz)",
+    "cta_keyword": "WYCENA",
+    "reply_hint": "Cześć, dzięki za komentarz! Masz już profil na Facebooku, czy zaczynasz od zera? Landing Page, czyli jedna strona z domeną na rok, zaczyna się od 800 zł. Strona Firmowa do 5 podstron od 1500 zł. Dokładną cenę ustalamy po krótkiej rozmowie. Napisz, czym zajmuje się Twoja firma i ile masz usług.",
+    "caption_ig": "Profil na Facebooku to dobre miejsce na posty. Ale ofertę, cennik i adres warto mieć u siebie.\n\nStrona daje 4 rzeczy, których sam profil nie da: szansę na wynik w Google po wpisaniu usługi i miasta, cennik w jednym stałym miejscu, własny adres i wygląd w stylu Twojej firmy. Profil nie znika. Podlinkujesz go na stronie.\n\nLanding Page zaczyna się od 800 zł, Strona Firmowa od 1500 zł. Dokładną cenę ustalamy po rozmowie.\n\nChcesz poznać cenę dla swojej firmy? Napisz WYCENA w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronadlafirmy #stronainternetowa #małybiznes #lokalnybiznes",
+    "caption_reel": "Twoja firma jest tylko na Facebooku? Klient szuka Cię w Google, a tam pusto.\n\nStrona to zmienia. Podstawowe SEO jest w każdym naszym pakiecie, oferta stoi w jednym miejscu, domena jest w cenie, a całą stronę projektujemy od zera, w kolorach i stylu Twojej firmy.\n\nNapisz WYCENA w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronadlafirmy #małybiznes #lokalnybiznes",
+    "reel_pendulum": {
+      "questions": [
+        "NIE MA CIĘ W GOOGLE?",
+        "CENNIK GINIE POD POSTAMI?",
+        "BEZ WŁASNEGO ADRESU?",
+        "PROFIL JAK KAŻDY INNY?"
+      ],
+      "answers": [
+        "OFERTA OPISANA DLA GOOGLE.",
+        "OFERTA W JEDNYM MIEJSCU.",
+        "DOMENA W CENIE STRONY.",
+        "PROJEKT OD ZERA."
+      ],
+      "closing": "TAK DZIAŁA WŁASNA STRONA.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Wiele lokalnych firm działa tylko na Facebooku. Da się. Do czasu, aż ktoś wpisze w Google nazwę usługi i miasto, a potem chce szybko znaleźć cennik.\n\nCzego sam profil nie da Twojej firmie:\n- szansy na wynik w Google po wpisaniu usługi i miasta,\n- cennika i usług w jednym miejscu, a nie pod nowymi postami,\n- własnego adresu, który wpiszesz na wizytówkę i fakturę,\n- wyglądu w kolorach i stylu Twojej firmy.\n\nProfil nie musi znikać. Na stronie podlinkujesz profil, a w każdym poście na Facebooku podasz adres strony, więc klient, który zobaczy Twój post, trafi prosto do cennika i formularza. Jedno pomaga drugiemu.\n\nW PageHub Landing Page, czyli jedna strona z domeną na rok w cenie, zaczyna się od 800 zł. Strona Firmowa do 5 podstron, z formularzem i domeną na 2 lata, od 1500 zł. Każdą piszemy od zera, bez szablonów. Dokładną cenę ustalamy po rozmowie: https://pagehub.pl/#contact",
+    "alt": "Okładka karuzeli PageHub: napis Firma tylko na Facebooku? Tracisz 4 rzeczy oraz zapowiedź czterech rzeczy, które daje firmie własna strona."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Facebook czy strona",
+      "title": "Firma tylko na Facebooku? Tracisz *4 rzeczy*",
+      "subtitle": "Co daje firmie własna strona i od czego zacząć."
+    },
+    {
+      "type": "text",
+      "title": "Profil działa na *cudzych* zasadach",
+      "body": "Na Facebooku o wyglądzie profilu i o tym, komu pokaże się Twój post, decyduje serwis. Na własnej stronie decydujesz Ty."
+    },
+    {
+      "type": "text",
+      "kicker": "1/4",
+      "title": "Szansa na wynik w *Google*",
+      "body": "Klient wpisuje usługę i miasto. Strona z dobrze opisaną ofertą ma szansę się pokazać. Podstawowe SEO jest w każdym naszym pakiecie."
+    },
+    {
+      "type": "text",
+      "kicker": "2/4",
+      "title": "Cennik w jednym *miejscu*",
+      "body": "Na profilu cennik i usługi giną pod nowymi postami. Na stronie klient znajdzie je od razu i zawsze w tym samym miejscu."
+    },
+    {
+      "type": "text",
+      "kicker": "3/4",
+      "title": "Własny *adres*",
+      "body": "Twoja nazwa z końcówką .pl na wizytówce, aucie i fakturze. Domena jest w cenie: na rok w Landing Page, na 2 lata w Stronie Firmowej."
+    },
+    {
+      "type": "text",
+      "kicker": "4/4",
+      "title": "Wygląd *Twojej* firmy",
+      "body": "Na Facebooku profile wyglądają podobnie. Stronę projektujemy i kodujemy od zera, w kolorach i stylu Twojej firmy."
+    },
+    {
+      "type": "list",
+      "title": "Strona daje *więcej*",
+      "items": [
+        "Szansę na wynik w Google",
+        "Cennik w jednym miejscu",
+        "Własny adres",
+        "Wygląd Twojej firmy"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Od czego *zacząć*?",
+      "items": [
+        "Landing Page od 800 zł: jedna strona",
+        "Strona Firmowa od 1500 zł: do 5 podstron",
+        "Profil zostaje, podlinkujesz go",
+        "Dokładna cena po rozmowie"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ile kosztuje *Twoja* strona?",
+      "body": "Napisz *WYCENA* w komentarzu albo wypełnij formularz na pagehub.pl. Cenę ustalamy po krótkiej rozmowie.",
+      "button": "Napisz WYCENA"
+    }
+  ]
+}

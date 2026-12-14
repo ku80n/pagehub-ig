@@ -1,0 +1,92 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "wtorek 15.12, 14:00",
+    "publish_at": "2026-12-15T14:00:00+01:00",
+    "pillar": "Edukacja i problemy klientów",
+    "topic": "Nieaktualna strona przed świętami: godziny, cennik, stare promocje i rok w stopce",
+    "goal": "zapisy (lista do przejścia po własnej stronie przed końcem roku)",
+    "cta_keyword": "PANEL",
+    "reply_hint": "Cześć, dzięki za komentarz! Masz już stronę, czy planujesz nową? Do naszych stron podpinamy prosty panel, w którym sam zmieniasz teksty i zdjęcia. Landing Page zaczyna się od 800 zł, Strona Firmowa od 1500 zł, dokładną cenę ustalamy po rozmowie. Napisz, czym zajmuje się Twoja firma i co najczęściej zmieniasz.",
+    "caption_ig": "Zmieniasz godziny na święta? Klient sprawdzi je na Twojej stronie, a nie na kartce w drzwiach.\n\nPrzed końcem grudnia zajrzyj w 4 miejsca. Godziny otwarcia, z datami, na przykład 24 i 31 grudnia. Cennik, jeśli od stycznia coś drożeje. Aktualności z promocjami, bo akcja sprzed lat wygląda jak porzucona strona i klient zaczyna się zastanawiać, czy firma jeszcze działa. I rok w stopce.\n\nW PageHub do naszych stron podpinamy prosty panel Decap CMS. Teksty i zdjęcia zmieniasz w nim sam.\n\nChcesz tak zmieniać swoją stronę? Napisz PANEL w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #stronainternetowa #małybiznes #lokalnybiznes",
+    "caption_reel": "Godziny na święta są już na Twojej stronie? Klient sprawdzi je tam, zanim wyjdzie z domu.\n\n4 stare informacje. 4 poprawki. Godziny wpisujesz razem z datami, starą promocję usuwasz, a ceny i teksty zmieniasz sam w prostym panelu Decap CMS, który w PageHub podpinamy do naszych stron.\n\nNapisz PANEL w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #małybiznes #lokalnybiznes",
+    "reel_pendulum": {
+      "questions": [
+        "STARE GODZINY NA ŚWIĘTA?",
+        "NIEAKTUALNY CENNIK?",
+        "PROMOCJA SPRZED LAT?",
+        "STARY ROK W STOPCE?"
+      ],
+      "answers": [
+        "GODZINY RAZEM Z DATAMI.",
+        "NOWE CENY WPISUJESZ SAM.",
+        "STARĄ PROMOCJĘ USUWASZ.",
+        "BIEŻĄCY ROK NA DOLE."
+      ],
+      "closing": "TAK WYGLĄDA AKTUALNA STRONA.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Wigilia, sylwester, potem ferie. W grudniu i styczniu wiele firm zmienia godziny otwarcia. Na drzwiach wisi kartka. A na Twojej stronie?\n\nKlient sprawdza godziny w telefonie, zanim wyjdzie z domu, i jeśli strona pokazuje stare, przyjdzie pod zamknięte drzwi. Następnym razem może już nie zaglądać na Twoją stronę. Poszuka w Google innej firmy.\n\nPrzed końcem roku zajrzyj w 4 miejsca:\n- godziny otwarcia z datami, na przykład 24 i 31 grudnia albo 6 stycznia,\n- cennik, jeśli od stycznia coś drożeje,\n- aktualności i promocje,\n- rok w stopce na samym dole.\n\nTo kilka minut pracy. Pod warunkiem, że nie musisz za każdym razem prosić o nią wykonawcy.\n\nDlatego w PageHub do naszych stron podpinamy prosty panel Decap CMS, w którym sam zmieniasz teksty i zdjęcia. Chcesz stronę, którą łatwo utrzymać w porządku? Napisz do nas: https://pagehub.pl/#contact",
+    "alt": "Okładka karuzeli PageHub: napis Nieaktualna strona? Tracisz klienta w święta oraz zapowiedź listy czterech miejsc na stronie do sprawdzenia przed końcem roku."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "przed świętami",
+      "title": "Nieaktualna strona? Tracisz klienta *w święta*",
+      "subtitle": "4 miejsca na stronie do sprawdzenia przed końcem roku."
+    },
+    {
+      "type": "text",
+      "title": "Stara informacja *kosztuje*",
+      "body": "Klient przychodzi pod zamknięte drzwi albo dzwoni o cenę, której już nie ma. Następnym razem nie sprawdzi Twojej strony. Poszuka innej firmy."
+    },
+    {
+      "type": "text",
+      "kicker": "1/4",
+      "title": "Godziny na *święta*",
+      "body": "Zmieniasz godziny w grudniu? Wpisz je na stronie razem z datami. Kartka na drzwiach nie pomoże komuś, kto sprawdza w telefonie, zanim wyjdzie z domu."
+    },
+    {
+      "type": "text",
+      "kicker": "2/4",
+      "title": "Cennik sprzed *podwyżki*",
+      "body": "Od stycznia coś drożeje? Zmień cenę także na stronie. Rozmowa, która zaczyna się od słów \"na stronie było taniej\", rzadko kończy się dobrze."
+    },
+    {
+      "type": "text",
+      "kicker": "3/4",
+      "title": "Promocja, która *minęła*",
+      "body": "Ostatni wpis w aktualnościach sprzed lat albo akcja, która dawno się skończyła. Klient widzi porzuconą stronę i zastanawia się, czy firma jeszcze działa."
+    },
+    {
+      "type": "text",
+      "kicker": "4/4",
+      "title": "Stary rok w *stopce*",
+      "body": "Drobiazg na samym dole strony. Ale ktoś, kto go zauważy, pomyśli, że od dawna nikt tu nie zagląda."
+    },
+    {
+      "type": "text",
+      "kicker": "w PageHub",
+      "title": "Zmieniasz to *sam*",
+      "body": "Do naszych stron podpinamy prosty panel. Teksty i zdjęcia zmieniasz w przeglądarce, bez czekania na wykonawcę."
+    },
+    {
+      "type": "list",
+      "title": "Przed świętami *sprawdź*",
+      "items": [
+        "Godziny razem z datami",
+        "Aktualny cennik",
+        "Aktualności i promocje",
+        "Bieżący rok w stopce"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Strona gotowa na *nowy rok*?",
+      "body": "Zapisz listę i przejdź po swojej stronie. Chcesz zmieniać ją sam? Napisz *PANEL* w komentarzu.",
+      "button": "Napisz PANEL"
+    }
+  ]
+}

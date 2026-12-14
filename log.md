@@ -20,3 +20,6 @@
 | 2026-12-07 | wtorek 8.12 | Edukacja | kłódka i https (nie wyszła 24.11 ani 1.12) | Połączenie nie jest prywatne? Tracisz klienta |
 | 2026-12-07 | czwartek 10.12 | Demonstracje | formularz kontaktowy: 4 rzeczy do sprawdzenia | Twój formularz odstrasza klientów? Sprawdź 4 rzeczy |
 | 2026-12-07 | sobota 12.12 | Edukacja | czytelność: kontrast, napis na zdjęciu, ściana tekstu, przycisk | Klient nie przeczyta Twojej strony? 4 powody |
+| 2026-12-14 | wtorek 15.12 | Edukacja | nieaktualna strona przed świętami: godziny, cennik, promocja, rok w stopce | Nieaktualna strona? Tracisz klienta w święta |
+| 2026-12-14 | czwartek 17.12 | Demonstracje | co robot Google dostaje ze strony: test Ctrl+U, Angular SSR | Google nie widzi Twojej oferty? Sprawdź to |
+| 2026-12-14 | sobota 19.12 | Oferta | firma tylko na Facebooku: 4 rzeczy, których nie da profil | Firma tylko na Facebooku? Tracisz 4 rzeczy |
