@@ -1,0 +1,86 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "wtorek 22.12, 14:00",
+    "publish_at": "2026-12-22T14:00:00+01:00",
+    "pillar": "Edukacja i problemy klientów",
+    "topic": "Zdjęcia na stronie firmy: zdjęcie z banku zdjęć, ciężki plik z telefonu, ciemny kadr, zdjęcie ucięte na telefonie",
+    "goal": "zapisy",
+    "cta_keyword": "KADR",
+    "reply_hint": "Cześć, dzięki za komentarz! Czym zajmuje się Twoja firma i masz już stronę? Jeśli tak, podeślij adres. Landing Page zaczyna się od 800 zł, Strona Firmowa do 5 podstron od 1500 zł, a dokładną cenę ustalamy po krótkiej rozmowie.",
+    "caption_ig": "Zdjęcie z banku zdjęć na stronie warsztatu? Klient nie zobaczy na nim ani jednego Twojego auta.\n\nZdjęcia mają pokazać Twoją pracę. Często robią odwrotnie. W PageHub widzimy 4 błędy:\n1. obce zdjęcie z internetu zamiast Twojego lokalu,\n2. ciężki plik prosto z telefonu, przez który strona długo się ładuje,\n3. ciemny kadr zrobiony wieczorem,\n4. zdjęcie, które na telefonie ucina pół produktu.\n\nDa się?\n\nTak, każdy z nich poprawisz bez sesji w studiu, a w karuzeli masz po kolei, co zrobić z każdym zdjęciem.\n\nZapisz post i przejrzyj z nim zdjęcia na swojej stronie.\n\n#stronywww #stronadlafirmy #małybiznes #lokalnybiznes",
+    "caption_reel": "4 błędy ze zdjęciami na stronie firmy. I co z nimi robimy w PageHub.\n\nObce zdjęcie zastępuje Twoja praca. Ciężki plik zmniejszamy. Ciemny kadr? Zrób go w dzień. A zdjęcie układamy tak, żeby na telefonie, tablecie i komputerze było widać cały produkt.\n\nNapisz KADR w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #stronadlafirmy #małybiznes",
+    "reel_pendulum": {
+      "questions": [
+        "ZDJĘCIA Z INTERNETU?",
+        "ZDJĘCIA ŁADUJĄ SIĘ WOLNO?",
+        "CIEMNE I ROZMAZANE?",
+        "UCIĘTE NA TELEFONIE?"
+      ],
+      "answers": [
+        "POKAŻ SWOJĄ PRACĘ.",
+        "PLIKI ZMNIEJSZONE.",
+        "ŚWIATŁO DZIENNE.",
+        "KADR POD KAŻDY EKRAN."
+      ],
+      "closing": "TAK DZIAŁA DOBRE ZDJĘCIE.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Zdjęcia na stronie firmy mają jedno zadanie. Pokazać, jak pracujesz.\n\nKlient patrzy na nie, zanim przeczyta choć jedno zdanie, więc 4 błędy widać od razu:\n1. zdjęcie z banku zdjęć zamiast Twojej pracy, lokalu albo efektów,\n2. ciężki plik prosto z aparatu w telefonie, przez który strona długo się wczytuje,\n3. ciemny, rozmazany kadr zrobiony wieczorem przy lampie,\n4. zdjęcie, które na wąskim ekranie telefonu ucina połowę produktu.\n\nSesja w studiu? Niepotrzebna. Wystarczy telefon, dzienne światło i kilka ujęć tej samej rzeczy. Resztę, czyli zmniejszenie plików i ułożenie zdjęć pod telefon, tablet i komputer, robimy w PageHub przy budowie strony.\n\nChcesz stronę, na której widać Twoją pracę? Napisz do nas: https://pagehub.pl/#contact",
+    "alt": "Okładka karuzeli PageHub: napis Te zdjęcia odstraszają Twoich klientów oraz zapowiedź czterech błędów ze zdjęciami na stronie firmy."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "zdjęcia na stronie",
+      "title": "Te zdjęcia *odstraszają* Twoich klientów",
+      "subtitle": "Cztery błędy i jak je poprawić."
+    },
+    {
+      "type": "text",
+      "title": "Klient najpierw *patrzy*",
+      "body": "Zdjęcia widzi, zanim przeczyta pierwsze zdanie. Jeśli nie pokazują Twojej pracy, nie mówią mu nic o firmie."
+    },
+    {
+      "type": "text",
+      "kicker": "1/4",
+      "title": "Zdjęcie z *internetu*",
+      "body": "Uśmiechnięty model z banku zdjęć nie pokaże Twojego warsztatu ani salonu. Zamiast niego wstaw swój lokal, narzędzia albo efekt pracy."
+    },
+    {
+      "type": "text",
+      "kicker": "2/4",
+      "title": "Ciężki plik z *telefonu*",
+      "body": "Zdjęcie wrzucone prosto z aparatu wczytuje się długo, zwłaszcza na telefonie. Przed wstawieniem na stronę trzeba je zmniejszyć."
+    },
+    {
+      "type": "text",
+      "kicker": "3/4",
+      "title": "Ciemno i *rozmazane*",
+      "body": "Zdjęcie zrobione wieczorem przy lampie wygląda na niedbałe. Zrób je w dzień, przy oknie, i zrób kilka ujęć tej samej rzeczy."
+    },
+    {
+      "type": "text",
+      "kicker": "4/4",
+      "title": "Ucięte na *telefonie*",
+      "body": "Szerokie zdjęcie na wąskim ekranie traci boki. Klient widzi pół auta albo pół fryzury. Kadr trzeba ułożyć osobno pod telefon."
+    },
+    {
+      "type": "list",
+      "title": "Zdjęcia, które *pracują*",
+      "items": [
+        "Twoja praca zamiast banku zdjęć",
+        "Pliki zmniejszone przed wstawieniem",
+        "Dzienne światło i kilka ujęć",
+        "Kadr sprawdzony na telefonie"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Twoje zdjęcia *przeszły*?",
+      "body": "Zapisz post i przejrzyj z nim swoją stronę. Chcesz nową? Napisz *KADR* w komentarzu albo wypełnij formularz na pagehub.pl.",
+      "button": "Napisz KADR"
+    }
+  ]
+}

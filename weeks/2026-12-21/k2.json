@@ -1,0 +1,87 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "czwartek 24.12, 14:00",
+    "publish_at": "2026-12-24T14:00:00+01:00",
+    "pillar": "Demonstracje i proces",
+    "topic": "Google Search Console w praktyce: słowa, po których klienci szukają firmy, wyświetlenia i kliknięcia, podstrony, telefon czy komputer",
+    "goal": "zapisy",
+    "cta_keyword": "WYNIKI",
+    "reply_hint": "Cześć, dzięki za komentarz! Masz już stronę, czy dopiero ją planujesz? Przy stronach, które robimy, podpinamy Google Search Console. Landing Page zaczyna się od 800 zł, Strona Firmowa od 1500 zł, a dokładną cenę ustalamy po krótkiej rozmowie. Napisz, czym zajmuje się Twoja firma.",
+    "caption_ig": "Wiesz, co klienci wpisują w Google, zanim trafią na Twoją stronę? Google to pokazuje.\n\nNarzędzie nazywa się Google Search Console i podpinamy je do stron, które robimy. Widać w nim słowa, po których pokazała się Twoja strona, ile razy ją wyświetlono, ile osób kliknęło, które podstrony przyciągają ludzi i czy wchodzą z telefonu, czy z komputera.\n\nBez tego zostaje zgadywanie.\n\nZapisz post na spokojniejszy styczeń.\n\n#stronywww #stronainternetowa #małybiznes #lokalnybiznes",
+    "caption_reel": "4 pytania o stronę, na które odpowiada Google Search Console.\n\nCzego szuka klient? Czy widzi Cię w Google, która podstrona działa i czy wchodzi z telefonu, czy z komputera, pokazuje jeden raport. Podpinamy to narzędzie do stron, które robimy w PageHub.\n\nNapisz WYNIKI w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #małybiznes #lokalnybiznes",
+    "reel_pendulum": {
+      "questions": [
+        "CZEGO SZUKA KLIENT?",
+        "WIDZĄ CIĘ W GOOGLE?",
+        "KTÓRA PODSTRONA DZIAŁA?",
+        "TELEFON CZY KOMPUTER?"
+      ],
+      "answers": [
+        "SŁOWA WPISANE W GOOGLE.",
+        "LICZBA WYŚWIETLEŃ.",
+        "WIDAĆ, GDZIE TRAFIAJĄ.",
+        "PODZIAŁ NA URZĄDZENIA."
+      ],
+      "closing": "TO WSZYSTKO POKAŻE GOOGLE.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Masz stronę, ale nie wiesz, czy ktoś ją w ogóle widzi? To częste. I da się to sprawdzić.\n\nGoogle Search Console to narzędzie Google, które podpinamy do stron, które robimy. Pokazuje między innymi:\n- słowa, po których Twoja strona pokazała się w wynikach,\n- ile razy ją wyświetlono i ile osób kliknęło,\n- które podstrony przyciągają najwięcej wejść,\n- czy klienci wchodzą z telefonu, czy z komputera.\n\nZ tego od razu widać, co poprawić: opis usługi, której nikt nie znajduje, albo widok na telefonie, jeśli stamtąd przychodzi większość osób.\n\nWięcej o stronach, które robimy: https://pagehub.pl",
+    "alt": "Okładka karuzeli PageHub: napis Wiesz, po czym klienci Cię szukają? oraz zapowiedź tego, co pokazuje Google Search Console."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Google Search Console",
+      "title": "Wiesz, po czym klienci Cię *szukają*?",
+      "subtitle": "Google to pokazuje. Zobacz, gdzie patrzeć."
+    },
+    {
+      "type": "text",
+      "title": "Strona bez pomiaru to *zgadywanie*",
+      "body": "Nie wiesz, czy ktoś widzi ją w Google ani po jakich słowach. Dlatego do stron, które robimy, podpinamy Google Search Console."
+    },
+    {
+      "type": "text",
+      "kicker": "1/4",
+      "title": "Słowa, po których Cię *znaleźli*",
+      "body": "Zakładka Zapytania pokazuje, co ludzie wpisali w Google, zanim zobaczyli Twoją stronę. Na przykład nazwę usługi z miastem."
+    },
+    {
+      "type": "text",
+      "kicker": "2/4",
+      "title": "Ile razy Cię *zobaczyli*",
+      "body": "Wyświetlenia mówią, ile razy link do Twojej strony pojawił się w wynikach. Kliknięcia mówią, ile osób w niego weszło."
+    },
+    {
+      "type": "text",
+      "kicker": "3/4",
+      "title": "Która podstrona *działa*",
+      "body": "Zakładka Strony pokazuje, gdzie trafiają ludzie z Google. Widzisz, czy docierają do cennika, czy tylko na stronę główną."
+    },
+    {
+      "type": "text",
+      "kicker": "4/4",
+      "title": "Telefon czy *komputer*",
+      "body": "Raport dzieli wejścia według urządzeń. Jeśli większość przychodzi z telefonu, wiesz, który widok strony dopracować najpierw."
+    },
+    {
+      "type": "list",
+      "title": "Co pokazuje *Search Console*",
+      "items": [
+        "Słowa, po których Cię szukają",
+        "Wyświetlenia w wynikach Google",
+        "Kliknięcia, czyli wejścia",
+        "Podstrony, na które trafiają",
+        "Telefon czy komputer"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Zapisz na *styczeń*",
+      "body": "Wrócisz do tego, gdy będzie spokojniej. Chcesz stronę, którą da się zmierzyć? Napisz *WYNIKI* w komentarzu albo wypełnij formularz na pagehub.pl.",
+      "button": "Napisz WYNIKI"
+    }
+  ]
+}

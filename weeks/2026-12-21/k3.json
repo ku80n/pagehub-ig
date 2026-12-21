@@ -1,0 +1,86 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "sobota 26.12, 10:00",
+    "publish_at": "2026-12-26T10:00:00+01:00",
+    "pillar": "Demonstracje i proces",
+    "topic": "Zanim zamówisz stronę: co przygotować przed pierwszą rozmową (cel strony, lista usług z ceną od, dane kontaktowe, strony, które się podobają)",
+    "goal": "zapytania (komentarz START albo formularz)",
+    "cta_keyword": "START",
+    "reply_hint": "Cześć, dzięki za komentarz! Czym zajmuje się Twoja firma i co klient ma zrobić na stronie: zadzwonić, zapisać się czy przyjść? Landing Page zaczyna się od 800 zł, Strona Firmowa do 5 podstron od 1500 zł. Dokładną cenę ustalamy po krótkiej rozmowie.",
+    "caption_ig": "Planujesz nową stronę w styczniu? Przygotuj 4 rzeczy, a pierwsza rozmowa będzie krótka i konkretna.\n\n1. Cel strony, czyli co klient ma zrobić.\n2. Lista usług z ceną od.\n3. Adres, telefon, mail i godziny.\n4. Kilka stron, które Ci się podobają, z jednym zdaniem dlaczego.\n\nTyle wystarczy. W PageHub każdą stronę piszemy od zera, więc właśnie te odpowiedzi decydują o zakresie, wyglądzie i cenie.\n\nMasz już listę? Napisz START w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronadlafirmy #stronainternetowa #małybiznes #lokalnybiznes",
+    "caption_reel": "Nowa strona w styczniu? Najpierw 4 pytania.\n\nPo co Ci strona, jakie usługi pokazać, jak klient ma się z Tobą skontaktować i jak ma wyglądać Twoja strona. Z tymi odpowiedziami w PageHub ustalamy zakres i cenę. Landing Page zaczyna się od 800 zł.\n\nNapisz START w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronadlafirmy #małybiznes #lokalnybiznes",
+    "reel_pendulum": {
+      "questions": [
+        "PO CO CI STRONA?",
+        "JAKIE USŁUGI POKAZAĆ?",
+        "JAK SIĘ SKONTAKTOWAĆ?",
+        "JAKI MA BYĆ WYGLĄD?"
+      ],
+      "answers": [
+        "JEDEN JASNY CEL.",
+        "USŁUGI Z CENAMI.",
+        "ADRES, TELEFON, GODZINY.",
+        "STRONY, KTÓRE LUBISZ."
+      ],
+      "closing": "TAK ZACZYNA SIĘ TWOJA STRONA.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Święta. Między nimi a Nowym Rokiem zwykle jest chwila, żeby na spokojnie pomyśleć o firmie i o tym, co chcesz w niej zmienić w styczniu.\n\nPlanujesz nową stronę? Przygotuj 4 rzeczy przed pierwszą rozmową z wykonawcą:\n1. cel strony, czyli co Twój klient ma zrobić: zadzwonić, zapisać się czy przyjść,\n2. listę Twoich usług z ceną od albo przynajmniej zakresem,\n3. dane kontaktowe: adres, telefon, godziny i mail, na który mają przychodzić wiadomości z formularza,\n4. kilka stron, które Ci się podobają, z jednym zdaniem, co w nich lubisz.\n\nDokument? Nie trzeba.\n\nWystarczy notatka w telefonie, którą pokażesz nam w rozmowie, a my na jej podstawie dużo szybciej ustalimy z Tobą zakres strony i jej cenę.\n\nW PageHub każdą stronę piszemy od zera, bez szablonów. Landing Page od 800 zł, Strona Firmowa od 1500 zł. Dokładną cenę ustalamy po rozmowie: https://pagehub.pl/#contact",
+    "alt": "Okładka karuzeli PageHub: napis Zanim zamówisz stronę, przygotuj 4 rzeczy oraz zapowiedź listy rzeczy do przygotowania przed rozmową o stronie."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "plan na styczeń",
+      "title": "Zanim zamówisz stronę, przygotuj *4 rzeczy*",
+      "subtitle": "Notatka w telefonie wystarczy."
+    },
+    {
+      "type": "text",
+      "title": "Przyjdź z *konkretami*",
+      "body": "Cenę strony ustalamy po rozmowie. Im więcej konkretów przyniesiesz, tym szybciej ustalimy zakres i *dokładną* wycenę."
+    },
+    {
+      "type": "text",
+      "kicker": "1/4",
+      "title": "Po co Ci *strona*?",
+      "body": "Co klient ma na niej zrobić: zadzwonić, zapisać się czy przyjść? Jeden główny cel ustawia całą resztę."
+    },
+    {
+      "type": "text",
+      "kicker": "2/4",
+      "title": "Lista *usług*",
+      "body": "Co robisz i dla kogo, każda usługa w jednym zdaniu. Przy każdej cena od albo przynajmniej zakres."
+    },
+    {
+      "type": "text",
+      "kicker": "3/4",
+      "title": "Dane *kontaktowe*",
+      "body": "Adres, telefon, godziny i mail, na który mają przychodzić wiadomości z formularza. Wszystko sprawdzone, aktualne."
+    },
+    {
+      "type": "text",
+      "kicker": "4/4",
+      "title": "Strony, które Ci się *podobają*",
+      "body": "Kilka adresów z dowolnej branży i jedno zdanie przy każdym: kolory, układ, sposób pisania. Projekt i tak robimy od zera."
+    },
+    {
+      "type": "list",
+      "title": "Twoja *lista*",
+      "items": [
+        "Jeden cel strony",
+        "Usługi z ceną od",
+        "Adres, telefon, mail, godziny",
+        "Kilka stron, które lubisz"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Masz już *listę*?",
+      "body": "Napisz *START* w komentarzu albo wypełnij formularz na pagehub.pl. Porozmawiamy o Twojej stronie i przygotujemy wycenę.",
+      "button": "Napisz START"
+    }
+  ]
+}

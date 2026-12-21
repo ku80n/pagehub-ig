@@ -1,0 +1,204 @@
+
+<title>PageHub Instagram</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* layout: one column of posts in publishing order; each post = slide strip + two caption panes */
+:root {
+  --bg: #0B0F14; --panel: #121821; --line: #243040; --fg: #E6EDF3;
+  --muted: #8B98A8; --accent: #1C98C3; --accent-ink: #0B0F14; --ok: #3FB68B;
+  --display: "IBM Plex Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+  --bg: #F3F6F8; --panel: #FFFFFF; --line: #D5DEE6; --fg: #0F1720;
+  --muted: #5A6878; --accent: #13789C; --accent-ink: #FFFFFF; --ok: #1F8A63; color-scheme: light } }
+:root[data-theme="light"] {
+  --bg: #F3F6F8; --panel: #FFFFFF; --line: #D5DEE6; --fg: #0F1720;
+  --muted: #5A6878; --accent: #13789C; --accent-ink: #FFFFFF; --ok: #1F8A63; color-scheme: light }
+body { background: var(--bg); color: var(--fg); font: 16px/1.55 var(--body); }
+.wrap { max-width: 1000px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 56px; }
+header { display: flex; flex-direction: column; gap: 10px; }
+.eyebrow { font: 500 13px var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h1 { font: 700 clamp(28px, 5vw, 40px)/1.15 var(--display); letter-spacing: -.02em; text-wrap: balance; margin: 0; }
+.how { color: var(--muted); max-width: 62ch; margin: 0; }
+.how b { color: var(--fg); font-weight: 600; }
+article { display: flex; flex-direction: column; gap: 18px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { font: 500 13px var(--display); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+.chip.when { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+h2 { font: 700 clamp(20px, 3.4vw, 26px)/1.25 var(--display); margin: 0; text-wrap: balance; }
+.strip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+.strip img { flex: none; width: min(300px, 72vw); aspect-ratio: 4 / 5; height: auto; max-width: 100%;
+  border-radius: 10px; border: 1px solid var(--line); scroll-snap-align: start; background: #0B0F14; }
+.hint { font-size: 13px; color: var(--muted); margin: -6px 0 0; }
+.panes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 14px; }
+.pane { background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.pane-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.pane-title { font: 500 13px var(--display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.copy { font: 600 14px var(--body); color: var(--accent-ink); background: var(--accent); border: 0;
+  border-radius: 8px; padding: 7px 14px; cursor: pointer; }
+.copy:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.copy.done { background: var(--ok); }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font: 15px/1.55 var(--body); }
+.alt { font-size: 14px; color: var(--muted); }
+.alt b { color: var(--fg); font-weight: 600; }
+.nw { white-space: nowrap; }
+footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (prefers-reduced-motion: reduce) { .strip { scroll-behavior: auto; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">PageHub · Instagram</span>
+    <h1>Karuzele na <span class="nw">21-27</span> grudnia 2026</h1>
+    <p class="how">Przejrzyj, popraw co chcesz i zaplanuj w <b>Meta Business Suite</b>: wgraj slajdy w kolejności, wklej podpis, ustaw godzinę z etykiety. Wszystkie pliki są też w paczce ZIP w czacie.</p>
+  </header>
+  <article>
+  <div class="meta"><span class="chip when">wtorek 22.12, 14:00</span>
+  <span class="chip">Edukacja i problemy klientów</span><span class="chip">8 slajdów</span></div>
+  <h2>Zdjęcia na stronie firmy: zdjęcie z banku zdjęć, ciężki plik z telefonu, ciemny kadr, zdjęcie ucięte na telefonie</h2>
+  <div class="strip"><img src="k1/01.png" alt="Okładka karuzeli PageHub: napis Te zdjęcia odstraszają Twoich klientów oraz zapowiedź czterech błędów ze zdjęciami na stronie firmy." loading="lazy" width="1080" height="1350"><img src="k1/02.png" alt="Slajd 2 z 8" loading="lazy" width="1080" height="1350"><img src="k1/03.png" alt="Slajd 3 z 8" loading="lazy" width="1080" height="1350"><img src="k1/04.png" alt="Slajd 4 z 8" loading="lazy" width="1080" height="1350"><img src="k1/05.png" alt="Slajd 5 z 8" loading="lazy" width="1080" height="1350"><img src="k1/06.png" alt="Slajd 6 z 8" loading="lazy" width="1080" height="1350"><img src="k1/07.png" alt="Slajd 7 z 8" loading="lazy" width="1080" height="1350"><img src="k1/08.png" alt="Slajd 8 z 8" loading="lazy" width="1080" height="1350"></div>
+  <p class="hint">Przewiń w bok. Przytrzymaj grafikę (telefon) albo kliknij prawym (komputer), żeby zapisać.</p>
+  <div class="panes">
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Instagram</span>
+  <button class="copy" type="button" data-target="ig1">Kopiuj</button></div>
+  <p class="text" id="ig1">Zdjęcie z banku zdjęć na stronie warsztatu? Klient nie zobaczy na nim ani jednego Twojego auta.
+
+Zdjęcia mają pokazać Twoją pracę. Często robią odwrotnie. W PageHub widzimy 4 błędy:
+1. obce zdjęcie z internetu zamiast Twojego lokalu,
+2. ciężki plik prosto z telefonu, przez który strona długo się ładuje,
+3. ciemny kadr zrobiony wieczorem,
+4. zdjęcie, które na telefonie ucina pół produktu.
+
+Da się?
+
+Tak, każdy z nich poprawisz bez sesji w studiu, a w karuzeli masz po kolei, co zrobić z każdym zdjęciem.
+
+Zapisz post i przejrzyj z nim zdjęcia na swojej stronie.
+
+#stronywww #stronadlafirmy #małybiznes #lokalnybiznes</p>
+</div>
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Facebook</span>
+  <button class="copy" type="button" data-target="fb1">Kopiuj</button></div>
+  <p class="text" id="fb1">Zdjęcia na stronie firmy mają jedno zadanie. Pokazać, jak pracujesz.
+
+Klient patrzy na nie, zanim przeczyta choć jedno zdanie, więc 4 błędy widać od razu:
+1. zdjęcie z banku zdjęć zamiast Twojej pracy, lokalu albo efektów,
+2. ciężki plik prosto z aparatu w telefonie, przez który strona długo się wczytuje,
+3. ciemny, rozmazany kadr zrobiony wieczorem przy lampie,
+4. zdjęcie, które na wąskim ekranie telefonu ucina połowę produktu.
+
+Sesja w studiu? Niepotrzebna. Wystarczy telefon, dzienne światło i kilka ujęć tej samej rzeczy. Resztę, czyli zmniejszenie plików i ułożenie zdjęć pod telefon, tablet i komputer, robimy w PageHub przy budowie strony.
+
+Chcesz stronę, na której widać Twoją pracę? Napisz do nas: https://pagehub.pl/#contact</p>
+</div>
+  </div>
+  <p class="alt"><b>Tekst alternatywny okładki:</b> Okładka karuzeli PageHub: napis Te zdjęcia odstraszają Twoich klientów oraz zapowiedź czterech błędów ze zdjęciami na stronie firmy.</p>
+</article><article>
+  <div class="meta"><span class="chip when">czwartek 24.12, 14:00</span>
+  <span class="chip">Demonstracje i proces</span><span class="chip">8 slajdów</span></div>
+  <h2>Google Search Console w praktyce: słowa, po których klienci szukają firmy, wyświetlenia i kliknięcia, podstrony, telefon czy komputer</h2>
+  <div class="strip"><img src="k2/01.png" alt="Okładka karuzeli PageHub: napis Wiesz, po czym klienci Cię szukają? oraz zapowiedź tego, co pokazuje Google Search Console." loading="lazy" width="1080" height="1350"><img src="k2/02.png" alt="Slajd 2 z 8" loading="lazy" width="1080" height="1350"><img src="k2/03.png" alt="Slajd 3 z 8" loading="lazy" width="1080" height="1350"><img src="k2/04.png" alt="Slajd 4 z 8" loading="lazy" width="1080" height="1350"><img src="k2/05.png" alt="Slajd 5 z 8" loading="lazy" width="1080" height="1350"><img src="k2/06.png" alt="Slajd 6 z 8" loading="lazy" width="1080" height="1350"><img src="k2/07.png" alt="Slajd 7 z 8" loading="lazy" width="1080" height="1350"><img src="k2/08.png" alt="Slajd 8 z 8" loading="lazy" width="1080" height="1350"></div>
+  <p class="hint">Przewiń w bok. Przytrzymaj grafikę (telefon) albo kliknij prawym (komputer), żeby zapisać.</p>
+  <div class="panes">
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Instagram</span>
+  <button class="copy" type="button" data-target="ig2">Kopiuj</button></div>
+  <p class="text" id="ig2">Wiesz, co klienci wpisują w Google, zanim trafią na Twoją stronę? Google to pokazuje.
+
+Narzędzie nazywa się Google Search Console i podpinamy je do stron, które robimy. Widać w nim słowa, po których pokazała się Twoja strona, ile razy ją wyświetlono, ile osób kliknęło, które podstrony przyciągają ludzi i czy wchodzą z telefonu, czy z komputera.
+
+Bez tego zostaje zgadywanie.
+
+Zapisz post na spokojniejszy styczeń.
+
+#stronywww #stronainternetowa #małybiznes #lokalnybiznes</p>
+</div>
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Facebook</span>
+  <button class="copy" type="button" data-target="fb2">Kopiuj</button></div>
+  <p class="text" id="fb2">Masz stronę, ale nie wiesz, czy ktoś ją w ogóle widzi? To częste. I da się to sprawdzić.
+
+Google Search Console to narzędzie Google, które podpinamy do stron, które robimy. Pokazuje między innymi:
+- słowa, po których Twoja strona pokazała się w wynikach,
+- ile razy ją wyświetlono i ile osób kliknęło,
+- które podstrony przyciągają najwięcej wejść,
+- czy klienci wchodzą z telefonu, czy z komputera.
+
+Z tego od razu widać, co poprawić: opis usługi, której nikt nie znajduje, albo widok na telefonie, jeśli stamtąd przychodzi większość osób.
+
+Więcej o stronach, które robimy: https://pagehub.pl</p>
+</div>
+  </div>
+  <p class="alt"><b>Tekst alternatywny okładki:</b> Okładka karuzeli PageHub: napis Wiesz, po czym klienci Cię szukają? oraz zapowiedź tego, co pokazuje Google Search Console.</p>
+</article><article>
+  <div class="meta"><span class="chip when">sobota 26.12, 10:00</span>
+  <span class="chip">Demonstracje i proces</span><span class="chip">8 slajdów</span></div>
+  <h2>Zanim zamówisz stronę: co przygotować przed pierwszą rozmową (cel strony, lista usług z ceną od, dane kontaktowe, strony, które się podobają)</h2>
+  <div class="strip"><img src="k3/01.png" alt="Okładka karuzeli PageHub: napis Zanim zamówisz stronę, przygotuj 4 rzeczy oraz zapowiedź listy rzeczy do przygotowania przed rozmową o stronie." loading="lazy" width="1080" height="1350"><img src="k3/02.png" alt="Slajd 2 z 8" loading="lazy" width="1080" height="1350"><img src="k3/03.png" alt="Slajd 3 z 8" loading="lazy" width="1080" height="1350"><img src="k3/04.png" alt="Slajd 4 z 8" loading="lazy" width="1080" height="1350"><img src="k3/05.png" alt="Slajd 5 z 8" loading="lazy" width="1080" height="1350"><img src="k3/06.png" alt="Slajd 6 z 8" loading="lazy" width="1080" height="1350"><img src="k3/07.png" alt="Slajd 7 z 8" loading="lazy" width="1080" height="1350"><img src="k3/08.png" alt="Slajd 8 z 8" loading="lazy" width="1080" height="1350"></div>
+  <p class="hint">Przewiń w bok. Przytrzymaj grafikę (telefon) albo kliknij prawym (komputer), żeby zapisać.</p>
+  <div class="panes">
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Instagram</span>
+  <button class="copy" type="button" data-target="ig3">Kopiuj</button></div>
+  <p class="text" id="ig3">Planujesz nową stronę w styczniu? Przygotuj 4 rzeczy, a pierwsza rozmowa będzie krótka i konkretna.
+
+1. Cel strony, czyli co klient ma zrobić.
+2. Lista usług z ceną od.
+3. Adres, telefon, mail i godziny.
+4. Kilka stron, które Ci się podobają, z jednym zdaniem dlaczego.
+
+Tyle wystarczy. W PageHub każdą stronę piszemy od zera, więc właśnie te odpowiedzi decydują o zakresie, wyglądzie i cenie.
+
+Masz już listę? Napisz START w komentarzu albo wypełnij formularz na pagehub.pl.
+
+#stronadlafirmy #stronainternetowa #małybiznes #lokalnybiznes</p>
+</div>
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Facebook</span>
+  <button class="copy" type="button" data-target="fb3">Kopiuj</button></div>
+  <p class="text" id="fb3">Święta. Między nimi a Nowym Rokiem zwykle jest chwila, żeby na spokojnie pomyśleć o firmie i o tym, co chcesz w niej zmienić w styczniu.
+
+Planujesz nową stronę? Przygotuj 4 rzeczy przed pierwszą rozmową z wykonawcą:
+1. cel strony, czyli co Twój klient ma zrobić: zadzwonić, zapisać się czy przyjść,
+2. listę Twoich usług z ceną od albo przynajmniej zakresem,
+3. dane kontaktowe: adres, telefon, godziny i mail, na który mają przychodzić wiadomości z formularza,
+4. kilka stron, które Ci się podobają, z jednym zdaniem, co w nich lubisz.
+
+Dokument? Nie trzeba.
+
+Wystarczy notatka w telefonie, którą pokażesz nam w rozmowie, a my na jej podstawie dużo szybciej ustalimy z Tobą zakres strony i jej cenę.
+
+W PageHub każdą stronę piszemy od zera, bez szablonów. Landing Page od 800 zł, Strona Firmowa od 1500 zł. Dokładną cenę ustalamy po rozmowie: https://pagehub.pl/#contact</p>
+</div>
+  </div>
+  <p class="alt"><b>Tekst alternatywny okładki:</b> Okładka karuzeli PageHub: napis Zanim zamówisz stronę, przygotuj 4 rzeczy oraz zapowiedź listy rzeczy do przygotowania przed rozmową o stronie.</p>
+</article>
+  <footer>Wygenerowano automatycznie. Nic nie zostało opublikowane. Źródła i plan tygodnia: plan.md w repo.</footer>
+</div>
+
+<script>
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.copy');
+  if (!btn) return;
+  const src = document.getElementById(btn.dataset.target);
+  const text = src.innerText;
+  const done = () => { btn.textContent = 'Skopiowano'; btn.classList.add('done');
+    setTimeout(() => { btn.textContent = 'Kopiuj'; btn.classList.remove('done'); }, 1800); };
+  try { await navigator.clipboard.writeText(text); done(); }
+  catch (_) {
+    const r = document.createRange(); r.selectNodeContents(src);
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    btn.textContent = 'Zaznaczono, skopiuj ręcznie';
+  }
+});
+</script>

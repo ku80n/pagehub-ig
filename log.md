@@ -23,3 +23,6 @@
 | 2026-12-14 | wtorek 15.12 | Edukacja | nieaktualna strona przed świętami: godziny, cennik, promocja, rok w stopce | Nieaktualna strona? Tracisz klienta w święta |
 | 2026-12-14 | czwartek 17.12 | Demonstracje | co robot Google dostaje ze strony: test Ctrl+U, Angular SSR | Google nie widzi Twojej oferty? Sprawdź to |
 | 2026-12-14 | sobota 19.12 | Oferta | firma tylko na Facebooku: 4 rzeczy, których nie da profil | Firma tylko na Facebooku? Tracisz 4 rzeczy |
+| 2026-12-21 | wtorek 22.12 | Edukacja | zdjęcia na stronie: bank zdjęć, ciężki plik, ciemny kadr, ucięte na telefonie | Te zdjęcia odstraszają Twoich klientów |
+| 2026-12-21 | czwartek 24.12 | Demonstracje | Google Search Console: słowa, wyświetlenia i kliknięcia, podstrony, urządzenia | Wiesz, po czym klienci Cię szukają? |
+| 2026-12-21 | sobota 26.12 | Demonstracje | co przygotować przed zamówieniem strony: cel, usługi, kontakt, strony wzorcowe | Zanim zamówisz stronę, przygotuj 4 rzeczy |
