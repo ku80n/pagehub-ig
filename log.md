@@ -26,3 +26,6 @@
 | 2026-12-21 | wtorek 22.12 | Edukacja | zdjęcia na stronie: bank zdjęć, ciężki plik, ciemny kadr, ucięte na telefonie | Te zdjęcia odstraszają Twoich klientów |
 | 2026-12-21 | czwartek 24.12 | Demonstracje | Google Search Console: słowa, wyświetlenia i kliknięcia, podstrony, urządzenia | Wiesz, po czym klienci Cię szukają? |
 | 2026-12-21 | sobota 26.12 | Demonstracje | co przygotować przed zamówieniem strony: cel, usługi, kontakt, strony wzorcowe | Zanim zamówisz stronę, przygotuj 4 rzeczy |
+| 2026-12-28 | wtorek 29.12 | Edukacja | wynik w Google: tytuł Strona główna, przypadkowy opis, brak ikony, ten sam tytuł podstron | Strona główna w Google? Tracisz klienta |
+| 2026-12-28 | czwartek 31.12 | Edukacja | wyskakujące okna: promocja, baner cookies, czat na przycisku, newsletter na wejściu | Te okienka przeganiają Twoich klientów |
+| 2026-12-28 | sobota 2.01 | Demonstracje | co przygotować przed zamówieniem strony (nie wyszła 26.12, błąd Netlify 403) | Zanim zamówisz stronę, przygotuj 4 rzeczy |

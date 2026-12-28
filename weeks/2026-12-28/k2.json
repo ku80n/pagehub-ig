@@ -1,0 +1,86 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "czwartek 31.12, 14:00",
+    "publish_at": "2026-12-31T14:00:00+01:00",
+    "pillar": "Edukacja i problemy klientów",
+    "topic": "Wyskakujące okna na stronie: promocja na wejściu, duży baner cookies, czat na przycisku, zapis na newsletter od razu",
+    "goal": "udostępnienia",
+    "cta_keyword": "OKNO",
+    "reply_hint": "Cześć, dzięki za komentarz! Czym zajmuje się Twoja firma i masz już stronę? Jeśli tak, podeślij adres. Landing Page zaczyna się od 800 zł, Strona Firmowa do 5 podstron od 1500 zł, a dokładną cenę ustalamy po krótkiej rozmowie.",
+    "caption_ig": "Twój klient wchodzi po ofertę, a widzi okno z rabatem. Szuka krzyżyka. Wychodzi.\n\nNa telefonie takie okna zasłaniają prawie cały ekran, a malutki krzyżyk trzeba trafić palcem, zanim w ogóle zobaczysz, co firma sprzedaje. W karuzeli masz 4 najczęstsze:\n1. promocja, zanim klient zobaczy ofertę,\n2. baner cookies na pół ekranu,\n3. czat, który przykrywa przycisk kontaktu,\n4. zapis na newsletter w pierwszej sekundzie.\n\nNawet Google w swoich wskazówkach dla stron radzi małe banery zamiast okien, które zakrywają całą stronę.\n\nWyślij ten post komuś, kto ma sklep albo stronę z promocjami.\n\n#stronywww #stronadlafirmy #małybiznes #lokalnybiznes",
+    "caption_reel": "4 okna, przez które klient zamyka Twoją stronę. I co zrobić zamiast nich.\n\nPromocja jako pasek. Mały baner cookies na dole, przycisk kontaktu zawsze na wierzchu i zapis na newsletter dopiero na końcu strony, tak jak radzi też Google.\n\nNapisz OKNO w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #stronadlafirmy #małybiznes",
+    "reel_pendulum": {
+      "questions": [
+        "PROMOCJA ZASŁANIA STRONĘ?",
+        "COOKIES NA PÓŁ EKRANU?",
+        "CZAT ZASŁANIA PRZYCISK?",
+        "NEWSLETTER NA WEJŚCIU?"
+      ],
+      "answers": [
+        "PROMOCJA JAKO PASEK.",
+        "MAŁY BANER NA DOLE.",
+        "PRZYCISK ZAWSZE WIDAĆ.",
+        "ZAPIS NA DOLE STRONY."
+      ],
+      "closing": "TAK DZIAŁA DOBRA STRONA.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Ostatni dzień roku. Krótko.\n\nOtwórz swoją stronę na telefonie i zobacz, ile okien musisz zamknąć, zanim dojdziesz do oferty. Najczęściej to 4 rzeczy:\n1. okno z promocją, które wyskakuje, zanim klient zobaczy, co sprzedajesz,\n2. baner cookies, który zajmuje pół ekranu i zasłania nagłówek,\n3. dymek czatu, który przykrywa przycisk Zadzwoń albo Wyślij,\n4. prośba o zapis na newsletter w pierwszej sekundzie wizyty.\n\nDa się prościej, bo każde z tych okien można zastąpić czymś, co nie zasłania oferty i nie każe klientowi niczego zamykać. Promocja może być paskiem, zgoda na cookies małym banerem na dole, a zapis na newsletter może poczekać na końcu strony. Google w swoich wskazówkach też radzi małe banery zamiast okien na całą stronę.\n\nW PageHub każdą stronę projektujemy od zera, z widokiem na telefon, tablet i komputer. Landing Page od 800 zł, Strona Firmowa od 1500 zł. Chcesz porozmawiać o swojej? https://pagehub.pl/#contact",
+    "alt": "Okładka karuzeli PageHub: napis Te okienka przeganiają Twoich klientów oraz zapowiedź czterech okien, które zasłaniają stronę na telefonie."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "okienka na stronie",
+      "title": "Te *okienka* przeganiają Twoich klientów",
+      "subtitle": "Cztery okna, które zasłaniają ofertę na telefonie."
+    },
+    {
+      "type": "text",
+      "title": "Klient przyszedł po *ofertę*",
+      "body": "Zamiast niej widzi okno, które trzeba zamknąć. Na telefonie zasłania prawie cały ekran, a krzyżyk jest malutki."
+    },
+    {
+      "type": "text",
+      "kicker": "1/4",
+      "title": "Promocja na *dzień dobry*",
+      "body": "Okno z rabatem wyskakuje, zanim klient zobaczy, co sprzedajesz. Pokaż promocję na stronie, jako pasek albo osobny baner."
+    },
+    {
+      "type": "text",
+      "kicker": "2/4",
+      "title": "Cookies na *pół ekranu*",
+      "body": "Zgoda na cookies może być małym banerem na dole. Nie musi zakrywać nagłówka i przycisku kontaktu."
+    },
+    {
+      "type": "text",
+      "kicker": "3/4",
+      "title": "Czat na *przycisku*",
+      "body": "Dymek czatu w rogu potrafi przykryć przycisk Zadzwoń albo Wyślij. Sprawdź to na swoim telefonie."
+    },
+    {
+      "type": "text",
+      "kicker": "4/4",
+      "title": "Newsletter od *progu*",
+      "body": "Prośba o e-mail w pierwszej sekundzie wizyty? Klient jeszcze Cię nie zna. Zapis może poczekać na dole strony."
+    },
+    {
+      "type": "list",
+      "title": "Mniej *okienek*",
+      "items": [
+        "Promocja jako pasek, nie okno",
+        "Mały baner cookies na dole",
+        "Czat obok przycisków, nie na nich",
+        "Zapis na newsletter na dole strony"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Ile okien *zamykasz*?",
+      "body": "Otwórz swoją stronę na telefonie i sprawdź. Chcesz stronę bez tych okien? Napisz *OKNO* w komentarzu albo wypełnij formularz na pagehub.pl.",
+      "button": "Napisz OKNO"
+    }
+  ]
+}

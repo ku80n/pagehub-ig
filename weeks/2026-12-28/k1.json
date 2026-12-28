@@ -1,0 +1,86 @@
+{
+  "handle": "pagehub.pl",
+  "ig": "@pagehub.pl",
+  "meta": {
+    "when": "wtorek 29.12, 14:00",
+    "publish_at": "2026-12-29T14:00:00+01:00",
+    "pillar": "Edukacja i problemy klientów",
+    "topic": "Wynik w Google: tytuł Strona główna, przypadkowy opis, brak ikony, ten sam tytuł na każdej podstronie",
+    "goal": "zapisy",
+    "cta_keyword": "GOOGLE",
+    "reply_hint": "Cześć, dzięki za komentarz! Czym zajmuje się Twoja firma i masz już stronę? Jeśli tak, podeślij adres. Landing Page zaczyna się od 800 zł, Strona Firmowa do 5 podstron od 1500 zł, a dokładną cenę ustalamy po krótkiej rozmowie.",
+    "caption_ig": "Wpisz w Google nazwę swojej firmy. Widzisz tylko napis Strona główna? Klient też niewiele z niego wyczyta.\n\nZanim ktoś kliknie, ma przed sobą 4 rzeczy: tytuł, krótki opis, adres i małą ikonę. Wybiera po nich.\n\nW karuzeli są 4 błędy, które psują ten wynik:\n1. tytuł Strona główna,\n2. opis, który Google wybrał z przypadku,\n3. ogólny symbol zamiast Twojego logo,\n4. ten sam tytuł na każdej podstronie.\n\nW PageHub tytuły i opisy ustawiamy przy budowie strony, bo podstawowe SEO jest i w Landing Page od 800 zł, i w Stronie Firmowej od 1500 zł.\n\nZapisz post i porównaj z nim swój wynik.\n\n#stronywww #stronadlafirmy #małybiznes #lokalnybiznes",
+    "caption_reel": "4 poprawki Twojego wyniku w Google, zanim klient w ogóle kliknie.\n\nTytuł z usługą i miastem zamiast napisu Strona główna. Opis, który zachęca. Do tego Twoje logo obok adresu i osobny tytuł dla każdej podstrony, od cennika po kontakt, bo w PageHub to część podstawowego SEO.\n\nNapisz GOOGLE w komentarzu albo wypełnij formularz na pagehub.pl.\n\n#stronywww #stronadlafirmy #małybiznes",
+    "reel_pendulum": {
+      "questions": [
+        "W GOOGLE TYLKO STRONA GŁÓWNA?",
+        "PRZYPADKOWY OPIS W GOOGLE?",
+        "BEZ LOGO W WYNIKACH?",
+        "WSZĘDZIE TEN SAM TYTUŁ?"
+      ],
+      "answers": [
+        "USŁUGA I MIASTO W TYTULE.",
+        "OPIS, KTÓRY ZACHĘCA.",
+        "TWOJE LOGO OBOK ADRESU.",
+        "OSOBNY TYTUŁ PODSTRONY."
+      ],
+      "closing": "TAK WYGLĄDA DOBRY WYNIK.",
+      "url": "twoja-strona.pl"
+    },
+    "caption_fb": "Zrób prosty test. Wpisz w Google nazwę swojej firmy i popatrz na wynik jak ktoś obcy.\n\nKlient, zanim kliknie, widzi tylko 4 rzeczy: tytuł, krótki opis, adres i małą ikonę. To naprawdę wszystko.\nNajczęstsze błędy:\n1. tytuł Strona główna, z którego nie wiadomo, czym się zajmujesz ani gdzie działasz,\n2. brak opisu, więc Google sam wybiera fragment tekstu ze strony,\n3. brak ikony, czyli ogólny symbol zamiast Twojego logo,\n4. ten sam tytuł na każdej podstronie, przez co usługi, cennik i kontakt wyglądają w wynikach identycznie.\n\nDrobiazg? Nie. To pierwsze, co klient o Tobie czyta, często jeszcze zanim zobaczy Twoją stronę, Twoje zdjęcia albo cennik, więc od tych kilku słów zależy, czy w ogóle wejdzie. Google w swoich wskazówkach też radzi, żeby tytuł był opisowy i krótki, a nie ogólny w stylu Home.\n\nDa się to poprawić.\nW PageHub tytuły i opisy ustawiamy przy budowie strony. Podstawowe SEO jest w obu pakietach: Landing Page od 800 zł i Strona Firmowa od 1500 zł. Chcesz porozmawiać o swojej stronie? https://pagehub.pl/#contact",
+    "alt": "Okładka karuzeli PageHub: napis Strona główna w Google? Tracisz klienta oraz zapowiedź czterech błędów w wyniku wyszukiwania."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "wynik w Google",
+      "title": "Strona główna w *Google*? Tracisz klienta",
+      "subtitle": "Cztery rzeczy, które klient widzi przed kliknięciem."
+    },
+    {
+      "type": "text",
+      "title": "Klient wybiera, zanim *kliknie*",
+      "body": "W wynikach Google widzi tylko tytuł, krótki opis, adres i małą ikonę. Na tej podstawie decyduje, czy wejść do Ciebie."
+    },
+    {
+      "type": "text",
+      "kicker": "1/4",
+      "title": "Tytuł: *Strona główna*",
+      "body": "Ten napis nie mówi, czym zajmuje się firma ani gdzie działa. Lepiej: nazwa firmy, usługa i miasto."
+    },
+    {
+      "type": "text",
+      "kicker": "2/4",
+      "title": "Opis z *przypadku*",
+      "body": "Bez opisu Google sam wybiera fragment tekstu ze strony. Krótki opis z usługą i zachętą daje mu lepszy materiał."
+    },
+    {
+      "type": "text",
+      "kicker": "3/4",
+      "title": "Brak *ikony* firmy",
+      "body": "Obok adresu Google pokazuje małą ikonę strony. Bez niej widać ogólny symbol, a nie Twoje logo."
+    },
+    {
+      "type": "text",
+      "kicker": "4/4",
+      "title": "Ten sam tytuł *wszędzie*",
+      "body": "Usługi, cennik i kontakt z identycznym tytułem wyglądają w wynikach tak samo. Każda podstrona potrzebuje własnej nazwy."
+    },
+    {
+      "type": "list",
+      "title": "Dobry wynik w *Google*",
+      "items": [
+        "Tytuł z usługą i miastem",
+        "Opis, który zachęca do wejścia",
+        "Ikona z Twoim logo",
+        "Osobny tytuł każdej podstrony"
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Jak wygląda *Twój* wynik?",
+      "body": "Zapisz post i porównaj z nim wynik swojej firmy. Chcesz nową stronę? Napisz *GOOGLE* w komentarzu albo wypełnij formularz na pagehub.pl.",
+      "button": "Napisz GOOGLE"
+    }
+  ]
+}

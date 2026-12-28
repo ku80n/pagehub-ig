@@ -1,0 +1,210 @@
+
+<title>PageHub Instagram</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* layout: one column of posts in publishing order; each post = slide strip + two caption panes */
+:root {
+  --bg: #0B0F14; --panel: #121821; --line: #243040; --fg: #E6EDF3;
+  --muted: #8B98A8; --accent: #1C98C3; --accent-ink: #0B0F14; --ok: #3FB68B;
+  --display: "IBM Plex Mono", "DejaVu Sans Mono", ui-monospace, monospace;
+  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) {
+  --bg: #F3F6F8; --panel: #FFFFFF; --line: #D5DEE6; --fg: #0F1720;
+  --muted: #5A6878; --accent: #13789C; --accent-ink: #FFFFFF; --ok: #1F8A63; color-scheme: light } }
+:root[data-theme="light"] {
+  --bg: #F3F6F8; --panel: #FFFFFF; --line: #D5DEE6; --fg: #0F1720;
+  --muted: #5A6878; --accent: #13789C; --accent-ink: #FFFFFF; --ok: #1F8A63; color-scheme: light }
+body { background: var(--bg); color: var(--fg); font: 16px/1.55 var(--body); }
+.wrap { max-width: 1000px; margin: 0 auto; padding-block: 40px 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-direction: column; gap: 56px; }
+header { display: flex; flex-direction: column; gap: 10px; }
+.eyebrow { font: 500 13px var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h1 { font: 700 clamp(28px, 5vw, 40px)/1.15 var(--display); letter-spacing: -.02em; text-wrap: balance; margin: 0; }
+.how { color: var(--muted); max-width: 62ch; margin: 0; }
+.how b { color: var(--fg); font-weight: 600; }
+article { display: flex; flex-direction: column; gap: 18px; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { font: 500 13px var(--display); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+.chip.when { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+h2 { font: 700 clamp(20px, 3.4vw, 26px)/1.25 var(--display); margin: 0; text-wrap: balance; }
+.strip { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
+.strip img { flex: none; width: min(300px, 72vw); aspect-ratio: 4 / 5; height: auto; max-width: 100%;
+  border-radius: 10px; border: 1px solid var(--line); scroll-snap-align: start; background: #0B0F14; }
+.hint { font-size: 13px; color: var(--muted); margin: -6px 0 0; }
+.panes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 14px; }
+.pane { background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  padding: 16px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.pane-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.pane-title { font: 500 13px var(--display); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.copy { font: 600 14px var(--body); color: var(--accent-ink); background: var(--accent); border: 0;
+  border-radius: 8px; padding: 7px 14px; cursor: pointer; }
+.copy:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.copy.done { background: var(--ok); }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font: 15px/1.55 var(--body); }
+.alt { font-size: 14px; color: var(--muted); }
+.alt b { color: var(--fg); font-weight: 600; }
+.nw { white-space: nowrap; }
+footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
+@media (prefers-reduced-motion: reduce) { .strip { scroll-behavior: auto; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">PageHub · Instagram</span>
+    <h1>Karuzele na <span class="nw">28 grudnia</span> - <span class="nw">3 stycznia 2027</span></h1>
+    <p class="how">Przejrzyj, popraw co chcesz i zaplanuj w <b>Meta Business Suite</b>: wgraj slajdy w kolejności, wklej podpis, ustaw godzinę z etykiety. Wszystkie pliki są też w paczce ZIP w czacie.</p>
+  </header>
+  <article>
+  <div class="meta"><span class="chip when">wtorek 29.12, 14:00</span>
+  <span class="chip">Edukacja i problemy klientów</span><span class="chip">8 slajdów</span></div>
+  <h2>Wynik w Google: tytuł Strona główna, przypadkowy opis, brak ikony, ten sam tytuł na każdej podstronie</h2>
+  <div class="strip"><img src="k1/01.png" alt="Okładka karuzeli PageHub: napis Strona główna w Google? Tracisz klienta oraz zapowiedź czterech błędów w wyniku wyszukiwania." loading="lazy" width="1080" height="1350"><img src="k1/02.png" alt="Slajd 2 z 8" loading="lazy" width="1080" height="1350"><img src="k1/03.png" alt="Slajd 3 z 8" loading="lazy" width="1080" height="1350"><img src="k1/04.png" alt="Slajd 4 z 8" loading="lazy" width="1080" height="1350"><img src="k1/05.png" alt="Slajd 5 z 8" loading="lazy" width="1080" height="1350"><img src="k1/06.png" alt="Slajd 6 z 8" loading="lazy" width="1080" height="1350"><img src="k1/07.png" alt="Slajd 7 z 8" loading="lazy" width="1080" height="1350"><img src="k1/08.png" alt="Slajd 8 z 8" loading="lazy" width="1080" height="1350"></div>
+  <p class="hint">Przewiń w bok. Przytrzymaj grafikę (telefon) albo kliknij prawym (komputer), żeby zapisać.</p>
+  <div class="panes">
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Instagram</span>
+  <button class="copy" type="button" data-target="ig1">Kopiuj</button></div>
+  <p class="text" id="ig1">Wpisz w Google nazwę swojej firmy. Widzisz tylko napis Strona główna? Klient też niewiele z niego wyczyta.
+
+Zanim ktoś kliknie, ma przed sobą 4 rzeczy: tytuł, krótki opis, adres i małą ikonę. Wybiera po nich.
+
+W karuzeli są 4 błędy, które psują ten wynik:
+1. tytuł Strona główna,
+2. opis, który Google wybrał z przypadku,
+3. ogólny symbol zamiast Twojego logo,
+4. ten sam tytuł na każdej podstronie.
+
+W PageHub tytuły i opisy ustawiamy przy budowie strony, bo podstawowe SEO jest i w Landing Page od 800 zł, i w Stronie Firmowej od 1500 zł.
+
+Zapisz post i porównaj z nim swój wynik.
+
+#stronywww #stronadlafirmy #małybiznes #lokalnybiznes</p>
+</div>
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Facebook</span>
+  <button class="copy" type="button" data-target="fb1">Kopiuj</button></div>
+  <p class="text" id="fb1">Zrób prosty test. Wpisz w Google nazwę swojej firmy i popatrz na wynik jak ktoś obcy.
+
+Klient, zanim kliknie, widzi tylko 4 rzeczy: tytuł, krótki opis, adres i małą ikonę. To naprawdę wszystko.
+Najczęstsze błędy:
+1. tytuł Strona główna, z którego nie wiadomo, czym się zajmujesz ani gdzie działasz,
+2. brak opisu, więc Google sam wybiera fragment tekstu ze strony,
+3. brak ikony, czyli ogólny symbol zamiast Twojego logo,
+4. ten sam tytuł na każdej podstronie, przez co usługi, cennik i kontakt wyglądają w wynikach identycznie.
+
+Drobiazg? Nie. To pierwsze, co klient o Tobie czyta, często jeszcze zanim zobaczy Twoją stronę, Twoje zdjęcia albo cennik, więc od tych kilku słów zależy, czy w ogóle wejdzie. Google w swoich wskazówkach też radzi, żeby tytuł był opisowy i krótki, a nie ogólny w stylu Home.
+
+Da się to poprawić.
+W PageHub tytuły i opisy ustawiamy przy budowie strony. Podstawowe SEO jest w obu pakietach: Landing Page od 800 zł i Strona Firmowa od 1500 zł. Chcesz porozmawiać o swojej stronie? https://pagehub.pl/#contact</p>
+</div>
+  </div>
+  <p class="alt"><b>Tekst alternatywny okładki:</b> Okładka karuzeli PageHub: napis Strona główna w Google? Tracisz klienta oraz zapowiedź czterech błędów w wyniku wyszukiwania.</p>
+</article><article>
+  <div class="meta"><span class="chip when">czwartek 31.12, 14:00</span>
+  <span class="chip">Edukacja i problemy klientów</span><span class="chip">8 slajdów</span></div>
+  <h2>Wyskakujące okna na stronie: promocja na wejściu, duży baner cookies, czat na przycisku, zapis na newsletter od razu</h2>
+  <div class="strip"><img src="k2/01.png" alt="Okładka karuzeli PageHub: napis Te okienka przeganiają Twoich klientów oraz zapowiedź czterech okien, które zasłaniają stronę na telefonie." loading="lazy" width="1080" height="1350"><img src="k2/02.png" alt="Slajd 2 z 8" loading="lazy" width="1080" height="1350"><img src="k2/03.png" alt="Slajd 3 z 8" loading="lazy" width="1080" height="1350"><img src="k2/04.png" alt="Slajd 4 z 8" loading="lazy" width="1080" height="1350"><img src="k2/05.png" alt="Slajd 5 z 8" loading="lazy" width="1080" height="1350"><img src="k2/06.png" alt="Slajd 6 z 8" loading="lazy" width="1080" height="1350"><img src="k2/07.png" alt="Slajd 7 z 8" loading="lazy" width="1080" height="1350"><img src="k2/08.png" alt="Slajd 8 z 8" loading="lazy" width="1080" height="1350"></div>
+  <p class="hint">Przewiń w bok. Przytrzymaj grafikę (telefon) albo kliknij prawym (komputer), żeby zapisać.</p>
+  <div class="panes">
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Instagram</span>
+  <button class="copy" type="button" data-target="ig2">Kopiuj</button></div>
+  <p class="text" id="ig2">Twój klient wchodzi po ofertę, a widzi okno z rabatem. Szuka krzyżyka. Wychodzi.
+
+Na telefonie takie okna zasłaniają prawie cały ekran, a malutki krzyżyk trzeba trafić palcem, zanim w ogóle zobaczysz, co firma sprzedaje. W karuzeli masz 4 najczęstsze:
+1. promocja, zanim klient zobaczy ofertę,
+2. baner cookies na pół ekranu,
+3. czat, który przykrywa przycisk kontaktu,
+4. zapis na newsletter w pierwszej sekundzie.
+
+Nawet Google w swoich wskazówkach dla stron radzi małe banery zamiast okien, które zakrywają całą stronę.
+
+Wyślij ten post komuś, kto ma sklep albo stronę z promocjami.
+
+#stronywww #stronadlafirmy #małybiznes #lokalnybiznes</p>
+</div>
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Facebook</span>
+  <button class="copy" type="button" data-target="fb2">Kopiuj</button></div>
+  <p class="text" id="fb2">Ostatni dzień roku. Krótko.
+
+Otwórz swoją stronę na telefonie i zobacz, ile okien musisz zamknąć, zanim dojdziesz do oferty. Najczęściej to 4 rzeczy:
+1. okno z promocją, które wyskakuje, zanim klient zobaczy, co sprzedajesz,
+2. baner cookies, który zajmuje pół ekranu i zasłania nagłówek,
+3. dymek czatu, który przykrywa przycisk Zadzwoń albo Wyślij,
+4. prośba o zapis na newsletter w pierwszej sekundzie wizyty.
+
+Da się prościej, bo każde z tych okien można zastąpić czymś, co nie zasłania oferty i nie każe klientowi niczego zamykać. Promocja może być paskiem, zgoda na cookies małym banerem na dole, a zapis na newsletter może poczekać na końcu strony. Google w swoich wskazówkach też radzi małe banery zamiast okien na całą stronę.
+
+W PageHub każdą stronę projektujemy od zera, z widokiem na telefon, tablet i komputer. Landing Page od 800 zł, Strona Firmowa od 1500 zł. Chcesz porozmawiać o swojej? https://pagehub.pl/#contact</p>
+</div>
+  </div>
+  <p class="alt"><b>Tekst alternatywny okładki:</b> Okładka karuzeli PageHub: napis Te okienka przeganiają Twoich klientów oraz zapowiedź czterech okien, które zasłaniają stronę na telefonie.</p>
+</article><article>
+  <div class="meta"><span class="chip when">sobota 2.01, 10:00</span>
+  <span class="chip">Demonstracje i proces</span><span class="chip">8 slajdów</span></div>
+  <h2>Zanim zamówisz stronę: co przygotować przed pierwszą rozmową (cel strony, lista usług z ceną od, dane kontaktowe, strony, które się podobają)</h2>
+  <div class="strip"><img src="k3/01.png" alt="Okładka karuzeli PageHub: napis Zanim zamówisz stronę, przygotuj 4 rzeczy oraz zapowiedź listy rzeczy do przygotowania przed rozmową o stronie." loading="lazy" width="1080" height="1350"><img src="k3/02.png" alt="Slajd 2 z 8" loading="lazy" width="1080" height="1350"><img src="k3/03.png" alt="Slajd 3 z 8" loading="lazy" width="1080" height="1350"><img src="k3/04.png" alt="Slajd 4 z 8" loading="lazy" width="1080" height="1350"><img src="k3/05.png" alt="Slajd 5 z 8" loading="lazy" width="1080" height="1350"><img src="k3/06.png" alt="Slajd 6 z 8" loading="lazy" width="1080" height="1350"><img src="k3/07.png" alt="Slajd 7 z 8" loading="lazy" width="1080" height="1350"><img src="k3/08.png" alt="Slajd 8 z 8" loading="lazy" width="1080" height="1350"></div>
+  <p class="hint">Przewiń w bok. Przytrzymaj grafikę (telefon) albo kliknij prawym (komputer), żeby zapisać.</p>
+  <div class="panes">
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Instagram</span>
+  <button class="copy" type="button" data-target="ig3">Kopiuj</button></div>
+  <p class="text" id="ig3">Planujesz nową stronę w styczniu? Przygotuj 4 rzeczy, a pierwsza rozmowa będzie krótka i konkretna.
+
+1. Cel strony, czyli co klient ma zrobić.
+2. Lista usług z ceną od.
+3. Adres, telefon, mail i godziny.
+4. Kilka stron, które Ci się podobają, z jednym zdaniem dlaczego.
+
+Tyle wystarczy. W PageHub każdą stronę piszemy od zera, więc właśnie te odpowiedzi decydują o zakresie, wyglądzie i cenie.
+
+Masz już listę? Napisz START w komentarzu albo wypełnij formularz na pagehub.pl.
+
+#stronadlafirmy #stronainternetowa #małybiznes #lokalnybiznes</p>
+</div>
+    <div class="pane">
+  <div class="pane-head"><span class="pane-title">Podpis Facebook</span>
+  <button class="copy" type="button" data-target="fb3">Kopiuj</button></div>
+  <p class="text" id="fb3">Nowy rok. W planach nowa strona dla firmy? Zanim napiszesz do wykonawcy, usiądź na chwilę z notatką, bo dobrze przygotowana pierwsza rozmowa oszczędza czas Tobie i nam, a wycena jest wtedy po prostu dokładniejsza.
+
+Przygotuj 4 rzeczy przed pierwszą rozmową z wykonawcą:
+1. cel strony, czyli co Twój klient ma zrobić: zadzwonić, zapisać się czy przyjść,
+2. listę Twoich usług z ceną od albo przynajmniej zakresem,
+3. dane kontaktowe: adres, telefon, godziny i mail, na który mają przychodzić wiadomości z formularza,
+4. kilka stron, które Ci się podobają, z jednym zdaniem, co w nich lubisz.
+
+Dokument? Nie.
+
+Wystarczy notatka w telefonie, którą pokażesz nam w rozmowie, a my na jej podstawie dużo szybciej ustalimy z Tobą zakres strony i jej cenę.
+
+W PageHub każdą stronę piszemy od zera, bez szablonów. Landing Page od 800 zł, Strona Firmowa od 1500 zł. Dokładną cenę ustalamy po rozmowie: https://pagehub.pl/#contact</p>
+</div>
+  </div>
+  <p class="alt"><b>Tekst alternatywny okładki:</b> Okładka karuzeli PageHub: napis Zanim zamówisz stronę, przygotuj 4 rzeczy oraz zapowiedź listy rzeczy do przygotowania przed rozmową o stronie.</p>
+</article>
+  <footer>Wygenerowano automatycznie. Nic nie zostało opublikowane. Źródła i plan tygodnia: plan.md w repo.</footer>
+</div>
+
+<script>
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.copy');
+  if (!btn) return;
+  const src = document.getElementById(btn.dataset.target);
+  const text = src.innerText;
+  const done = () => { btn.textContent = 'Skopiowano'; btn.classList.add('done');
+    setTimeout(() => { btn.textContent = 'Kopiuj'; btn.classList.remove('done'); }, 1800); };
+  try { await navigator.clipboard.writeText(text); done(); }
+  catch (_) {
+    const r = document.createRange(); r.selectNodeContents(src);
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    btn.textContent = 'Zaznaczono, skopiuj ręcznie';
+  }
+});
+</script>
